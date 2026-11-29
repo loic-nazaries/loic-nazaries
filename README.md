@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Why 99% Accuracy Can Be Misleading in Fraud Detection](https://medium.com/@burakkilic408/why-99-accuracy-can-be-misleading-in-fraud-detection-36d953c71641?source=rss------data_science-5)
-- [10 GitHub Repos That Replace Expensive Software](https://python.plainenglish.io/10-github-repos-that-replace-expensive-software-a5e859f4ecd2?source=rss------data_science-5)
-- [Similarity Transformations: Changing Coordinates Without Changing the Transformation](https://medium.com/@anupamapb/similarity-transformations-changing-coordinates-without-changing-the-transformation-5a8786a08c18?source=rss------data_science-5)
-- [10 Python Tricks That Quietly Became Part of My Workflow](https://medium.com/codetodeploy/10-python-tricks-that-quietly-became-part-of-my-workflow-d8201a0d70c8?source=rss------data_science-5)
-- [8 Browser DevTools Tricks That Feel Like Developer Cheat Codes](https://python.plainenglish.io/8-browser-devtools-tricks-that-feel-like-developer-cheat-codes-3f3a3fde2847?source=rss------data_science-5)
-- [The US-China AI War Is Becoming a Problem for Southeast Asia. Who Really Pays the Price?](https://medium.com/@phanthimynhu2308ctho/the-us-china-ai-war-is-becoming-a-problem-for-southeast-asia-who-really-pays-the-price-149d73e8a457?source=rss------data_science-5)
-- [I Stopped Writing JavaScript Like a Beginner After Learning These 8 Tricks](https://javascript.plainenglish.io/i-stopped-writing-javascript-like-a-beginner-after-learning-these-8-tricks-fa76700623f4?source=rss------data_science-5)
-- [Review: Philips Hue Signe Smart Table Lamp vs Govee Table Lamp 2 — Which One Is Worth Your Money in…](https://medium.com/@econex23/review-philips-hue-signe-smart-table-lamp-vs-govee-table-lamp-2-which-one-is-worth-your-money-in-ade12d225683?source=rss------data_science-5)
-- [Someone Has to Know](https://medium.com/@maedeh.torkian/someone-has-to-know-29a03cb476b0?source=rss------data_science-5)
-- [Predicting When a Machine Will Fail: What NASA&#39;s Turbofan Data Taught Me](https://medium.com/@affanaftab786/predicting-when-a-machine-will-fail-what-nasas-turbofan-data-taught-me-ffe42924c3ce?source=rss------data_science-5)
+- [You Don’t Always Need a SPA to Build an Interactive Python Dashboard](https://alt.ctrlmag.com/you-dont-always-need-a-spa-to-build-an-interactive-python-dashboard-149ff366e66a?source=rss------data_science-5)
+- [Python: Understanding Data Structures and Algorithms](https://medium.com/@MarsIfeanyi/python-understanding-data-structures-and-algorithms-695b7c3532b7?source=rss------data_science-5)
+- [Google’s Guide to Fine-Tune Gemma](https://medium.com/data-science-in-your-pocket/googles-guide-to-fine-tune-gemma-b595318af657?source=rss------data_science-5)
+- [No Flat Map Keeps Everything: A Field Guide to Low-Dimensional Projections](https://medium.com/@gpilania/no-flat-map-keeps-everything-a-field-guide-to-low-dimensional-projections-1f5e4ab85ac2?source=rss------data_science-5)
+- [Teaching Machines to See the Economy](https://medium.com/@wilmaayuni1/teaching-machines-to-see-the-economy-672d93bde223?source=rss------data_science-5)
+- [DAILY SPRING DEVOTIONAL.](https://medium.com/@DailySpringDevotional/daily-spring-devotional-2c318abafecc?source=rss------data_science-5)
+- [Amazon’s 5 Predictions for 2027](https://www.towardsdeeplearning.com/amazons-5-predictions-for-2027-1e01e84a99e2?source=rss------data_science-5)
+- [[November 2026] Google to Charge AI Agents for Gmail &amp; Drive Access Starting April 2027](https://medium.com/@nevadayorkie/november-2026-google-to-charge-ai-agents-for-gmail-drive-access-starting-april-2027-66bb9bf77297?source=rss------data_science-5)
+- [Berapa WA Bank INA?](https://medium.com/@Masjoni/berapa-wa-bank-ina-b5c8d97459a2?source=rss------data_science-5)
+- [Walking in the Fog: How Neural Networks Actually Learn](https://medium.com/@mathieu.kremeth/walking-in-the-fog-how-neural-networks-actually-learn-9f88af68c3a3?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
