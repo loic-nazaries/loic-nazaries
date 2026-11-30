@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [You Don’t Always Need a SPA to Build an Interactive Python Dashboard](https://alt.ctrlmag.com/you-dont-always-need-a-spa-to-build-an-interactive-python-dashboard-149ff366e66a?source=rss------data_science-5)
-- [Python: Understanding Data Structures and Algorithms](https://medium.com/@MarsIfeanyi/python-understanding-data-structures-and-algorithms-695b7c3532b7?source=rss------data_science-5)
-- [Google’s Guide to Fine-Tune Gemma](https://medium.com/data-science-in-your-pocket/googles-guide-to-fine-tune-gemma-b595318af657?source=rss------data_science-5)
-- [No Flat Map Keeps Everything: A Field Guide to Low-Dimensional Projections](https://medium.com/@gpilania/no-flat-map-keeps-everything-a-field-guide-to-low-dimensional-projections-1f5e4ab85ac2?source=rss------data_science-5)
-- [Teaching Machines to See the Economy](https://medium.com/@wilmaayuni1/teaching-machines-to-see-the-economy-672d93bde223?source=rss------data_science-5)
-- [DAILY SPRING DEVOTIONAL.](https://medium.com/@DailySpringDevotional/daily-spring-devotional-2c318abafecc?source=rss------data_science-5)
-- [Amazon’s 5 Predictions for 2027](https://www.towardsdeeplearning.com/amazons-5-predictions-for-2027-1e01e84a99e2?source=rss------data_science-5)
-- [[November 2026] Google to Charge AI Agents for Gmail &amp; Drive Access Starting April 2027](https://medium.com/@nevadayorkie/november-2026-google-to-charge-ai-agents-for-gmail-drive-access-starting-april-2027-66bb9bf77297?source=rss------data_science-5)
-- [Berapa WA Bank INA?](https://medium.com/@Masjoni/berapa-wa-bank-ina-b5c8d97459a2?source=rss------data_science-5)
-- [Walking in the Fog: How Neural Networks Actually Learn](https://medium.com/@mathieu.kremeth/walking-in-the-fog-how-neural-networks-actually-learn-9f88af68c3a3?source=rss------data_science-5)
+- [A Russian A-60 Laser Plane That Took Decades to Build Was Destroyed at Taganrog — Only Two Ever…](https://medium.com/@TheGeopoliticalWorldview/a-russian-a-60-laser-plane-that-took-decades-to-build-was-destroyed-at-taganrog-only-two-ever-26695710a280?source=rss------data_science-5)
+- [15 Python Libraries for Servers, Logs, Releases, Pipelines and Config You Have Probably Not Tried…](https://python.plainenglish.io/15-python-libraries-for-servers-logs-releases-pipelines-and-config-you-have-probably-not-tried-5b05cac50534?source=rss------data_science-5)
+- [POSEIDON: Putin’s Nuclear Underwater Weapon Could Force NATO to Rethink How It Defends the Oceans](https://medium.com/@pukhtoonvlogs971/poseidon-putins-nuclear-underwater-weapon-could-force-nato-to-rethink-how-it-defends-the-oceans-445363b83777?source=rss------data_science-5)
+- [The 98L6 Yenisei Radar of Russia’s “Uninterceptable” S-500 Was Destroyed in Crimea — the System It…](https://medium.com/@TheGeopoliticalWorldview/the-98l6-yenisei-radar-of-russias-uninterceptable-s-500-was-destroyed-in-crimea-the-system-it-bef63b95ac11?source=rss------data_science-5)
+- [Getting Into University in South Korea: My Data Science Journey](https://medium.com/@byeolha/getting-into-university-in-south-korea-my-data-science-journey-f940ff1d313c?source=rss------data_science-5)
+- [The Silent Warriors of Poland](https://medium.com/@switamariusz/the-silent-warriors-of-poland-29c763baa970?source=rss------data_science-5)
+- [10 Python CLI Libraries for Typed Commands, Pretty Help, Tab Completion and Shells](https://python.plainenglish.io/10-python-cli-libraries-for-typed-commands-pretty-help-tab-completion-and-shells-edd0ecb99b8f?source=rss------data_science-5)
+- [Extracting Document Structure from PDFs: A Quick Review of the Field](https://medium.com/@astrobagel/extracting-document-structure-from-pdfs-a-quick-review-of-the-field-f2a5f8b2c073?source=rss------data_science-5)
+- [The New AI Jobs Booming Behind Inference](https://medium.com/the-ai-brief/the-new-ai-jobs-booming-behind-inference-8614dc3b57af?source=rss------data_science-5)
+- [What Could Dark Energy Actually Be?](https://medium.com/our-world-in-focus/what-could-dark-energy-actually-be-00a6e22a2f4d?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
