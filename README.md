@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [A Russian A-60 Laser Plane That Took Decades to Build Was Destroyed at Taganrog — Only Two Ever…](https://medium.com/@TheGeopoliticalWorldview/a-russian-a-60-laser-plane-that-took-decades-to-build-was-destroyed-at-taganrog-only-two-ever-26695710a280?source=rss------data_science-5)
-- [15 Python Libraries for Servers, Logs, Releases, Pipelines and Config You Have Probably Not Tried…](https://python.plainenglish.io/15-python-libraries-for-servers-logs-releases-pipelines-and-config-you-have-probably-not-tried-5b05cac50534?source=rss------data_science-5)
-- [POSEIDON: Putin’s Nuclear Underwater Weapon Could Force NATO to Rethink How It Defends the Oceans](https://medium.com/@pukhtoonvlogs971/poseidon-putins-nuclear-underwater-weapon-could-force-nato-to-rethink-how-it-defends-the-oceans-445363b83777?source=rss------data_science-5)
-- [The 98L6 Yenisei Radar of Russia’s “Uninterceptable” S-500 Was Destroyed in Crimea — the System It…](https://medium.com/@TheGeopoliticalWorldview/the-98l6-yenisei-radar-of-russias-uninterceptable-s-500-was-destroyed-in-crimea-the-system-it-bef63b95ac11?source=rss------data_science-5)
-- [Getting Into University in South Korea: My Data Science Journey](https://medium.com/@byeolha/getting-into-university-in-south-korea-my-data-science-journey-f940ff1d313c?source=rss------data_science-5)
-- [The Silent Warriors of Poland](https://medium.com/@switamariusz/the-silent-warriors-of-poland-29c763baa970?source=rss------data_science-5)
-- [10 Python CLI Libraries for Typed Commands, Pretty Help, Tab Completion and Shells](https://python.plainenglish.io/10-python-cli-libraries-for-typed-commands-pretty-help-tab-completion-and-shells-edd0ecb99b8f?source=rss------data_science-5)
-- [Extracting Document Structure from PDFs: A Quick Review of the Field](https://medium.com/@astrobagel/extracting-document-structure-from-pdfs-a-quick-review-of-the-field-f2a5f8b2c073?source=rss------data_science-5)
-- [The New AI Jobs Booming Behind Inference](https://medium.com/the-ai-brief/the-new-ai-jobs-booming-behind-inference-8614dc3b57af?source=rss------data_science-5)
-- [What Could Dark Energy Actually Be?](https://medium.com/our-world-in-focus/what-could-dark-energy-actually-be-00a6e22a2f4d?source=rss------data_science-5)
+- [File 04: The Carrington Event — The Night the Sky Ran the Telegraph](https://medium.com/@Spiritwhisper/file-04-the-carrington-event-the-night-the-sky-ran-the-telegraph-0df808a2e1de?source=rss------data_science-5)
+- [117 Osa Drones in Wooden Boxes: How Ukraine Killed a Dozen Irreplaceable Tu-95s From the Backs of…](https://medium.com/@TheGeopoliticalWorldview/117-osa-drones-in-wooden-boxes-how-ukraine-killed-a-dozen-irreplaceable-tu-95s-from-the-backs-of-c4d4e2866e6c?source=rss------data_science-5)
+- [Ordinal Logistic Regression in Python from A to Z: Rating Companies That Never Default](https://pub.towardsai.net/ordinal-logistic-regression-in-python-from-a-to-z-rating-companies-that-never-default-849215bde5ad?source=rss------data_science-5)
+- [13 Python Libraries for Code Rewrites, Queues, Audio, Excel and Releases You Have Probably Not…](https://python.plainenglish.io/13-python-libraries-for-code-rewrites-queues-audio-excel-and-releases-you-have-probably-not-7ff7a9f8c917?source=rss------data_science-5)
+- [Russia’s P-800 Oniks Was Built to Hunt Warships — So Why Is Ukraine Now Facing This Supersonic…](https://medium.com/@shahmeerswati99/russias-p-800-oniks-was-built-to-hunt-warships-so-why-is-ukraine-now-facing-this-supersonic-7c29d40410c4?source=rss------data_science-5)
+- [Russia’s KNYAZ VANDAL NOVGORODSKY Has a Weapon Ukraine’s Electronic Defences Cannot Easily Jam — Is…](https://medium.com/@shahmeerswati99/russias-knyaz-vandal-novgorodsky-has-a-weapon-ukraine-s-electronic-defences-cannot-easily-jam-is-552aa1fd7991?source=rss------data_science-5)
+- [Russia’s RBU-6000 Was Built to Hunt Submarines — So Why Is This Cold-War Naval Weapon Appearing on…](https://medium.com/@shahmeerswati99/russias-rbu-6000-was-built-to-hunt-submarines-so-why-is-this-cold-war-naval-weapon-appearing-on-2093fe4443cf?source=rss------data_science-5)
+- [File 03: The Demon Core — One Brick, One Screwdriver, Two Lives](https://medium.com/@Spiritwhisper/file-03-the-demon-core-one-brick-one-screwdriver-two-lives-ca4e3b93ada3?source=rss------data_science-5)
+- [7 Python Libraries for Rate-Limited API Scripts](https://blog.stackademic.com/7-python-libraries-for-rate-limited-api-scripts-59fc022c8915?source=rss------data_science-5)
+- [De datos atmosféricos a una solución MLOps reproducible](https://medium.com/@julianvillaseno/de-datos-atmosf%C3%A9ricos-a-una-soluci%C3%B3n-mlops-reproducible-d0fa21c242ba?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
