@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [File 04: The Carrington Event — The Night the Sky Ran the Telegraph](https://medium.com/@Spiritwhisper/file-04-the-carrington-event-the-night-the-sky-ran-the-telegraph-0df808a2e1de?source=rss------data_science-5)
-- [117 Osa Drones in Wooden Boxes: How Ukraine Killed a Dozen Irreplaceable Tu-95s From the Backs of…](https://medium.com/@TheGeopoliticalWorldview/117-osa-drones-in-wooden-boxes-how-ukraine-killed-a-dozen-irreplaceable-tu-95s-from-the-backs-of-c4d4e2866e6c?source=rss------data_science-5)
-- [Ordinal Logistic Regression in Python from A to Z: Rating Companies That Never Default](https://pub.towardsai.net/ordinal-logistic-regression-in-python-from-a-to-z-rating-companies-that-never-default-849215bde5ad?source=rss------data_science-5)
-- [13 Python Libraries for Code Rewrites, Queues, Audio, Excel and Releases You Have Probably Not…](https://python.plainenglish.io/13-python-libraries-for-code-rewrites-queues-audio-excel-and-releases-you-have-probably-not-7ff7a9f8c917?source=rss------data_science-5)
-- [Russia’s P-800 Oniks Was Built to Hunt Warships — So Why Is Ukraine Now Facing This Supersonic…](https://medium.com/@shahmeerswati99/russias-p-800-oniks-was-built-to-hunt-warships-so-why-is-ukraine-now-facing-this-supersonic-7c29d40410c4?source=rss------data_science-5)
-- [Russia’s KNYAZ VANDAL NOVGORODSKY Has a Weapon Ukraine’s Electronic Defences Cannot Easily Jam — Is…](https://medium.com/@shahmeerswati99/russias-knyaz-vandal-novgorodsky-has-a-weapon-ukraine-s-electronic-defences-cannot-easily-jam-is-552aa1fd7991?source=rss------data_science-5)
-- [Russia’s RBU-6000 Was Built to Hunt Submarines — So Why Is This Cold-War Naval Weapon Appearing on…](https://medium.com/@shahmeerswati99/russias-rbu-6000-was-built-to-hunt-submarines-so-why-is-this-cold-war-naval-weapon-appearing-on-2093fe4443cf?source=rss------data_science-5)
-- [File 03: The Demon Core — One Brick, One Screwdriver, Two Lives](https://medium.com/@Spiritwhisper/file-03-the-demon-core-one-brick-one-screwdriver-two-lives-ca4e3b93ada3?source=rss------data_science-5)
-- [7 Python Libraries for Rate-Limited API Scripts](https://blog.stackademic.com/7-python-libraries-for-rate-limited-api-scripts-59fc022c8915?source=rss------data_science-5)
-- [De datos atmosféricos a una solución MLOps reproducible](https://medium.com/@julianvillaseno/de-datos-atmosf%C3%A9ricos-a-una-soluci%C3%B3n-mlops-reproducible-d0fa21c242ba?source=rss------data_science-5)
+- [Hackers Took Over Healthcare Data Breaches](https://medium.com/@dhirpara_6337/hackers-took-over-healthcare-data-breaches-be9fda7ee608?source=rss------data_science-5)
+- [Atomik Labz Promo Code TOPQUA: Verified 30% Off Storewide Discount &lpar;December 2026&rpar;](https://medium.com/@alexanderguardia1997/atomik-labz-promo-code-topqua-verified-30-off-storewide-discount-december-2026-e9ef5b410676?source=rss------data_science-5)
+- [Which AI crawlers the top 10,000 sites block: December 2026](https://medium.com/@crawlcheck/which-ai-crawlers-the-top-10-000-sites-block-december-2026-8c9450f98c28?source=rss------data_science-5)
+- [Who publishes llms.txt and who blocks AI crawlers, by type](https://medium.com/@crawlcheck/who-publishes-llms-txt-and-who-blocks-ai-crawlers-by-type-c9a5000bc4a7?source=rss------data_science-5)
+- [What To Expect During And After A Successful Body swap spell](https://medium.com/@doctorkhann1/what-to-expect-during-and-after-a-successful-body-swap-spell-1dcafe8f0ccc?source=rss------data_science-5)
+- [Antigravity CLI now works in Google Colab](https://medium.com/google-colab/antigravity-cli-now-works-in-google-colab-f72fc4d45d52?source=rss------data_science-5)
+- [The Future of Data Engineering: How AI Is Changing Data Pipelines](https://medium.com/@muneebtariq.1214/the-future-of-data-engineering-how-ai-is-changing-data-pipelines-5e9bbed19cc9?source=rss------data_science-5)
+- [Finding Small-Cap Stocks Using Quantitative Filters](https://medium.com/@axionquant/finding-small-cap-stocks-using-quantitative-filters-4102f4cbd9b5?source=rss------data_science-5)
+- [Spotify Wrapped is the only surveillance anyone screenshots and shares](https://medium.com/design-bootcamp/spotify-wrapped-is-the-only-surveillance-anyone-screenshots-and-shares-1571fd2dadac?source=rss------data_science-5)
+- [Barriers To Documentation](https://medium.com/@11theyefire/barriers-to-documentation-33b4d226fa1f?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
