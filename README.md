@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Hackers Took Over Healthcare Data Breaches](https://medium.com/@dhirpara_6337/hackers-took-over-healthcare-data-breaches-be9fda7ee608?source=rss------data_science-5)
-- [Atomik Labz Promo Code TOPQUA: Verified 30% Off Storewide Discount &lpar;December 2026&rpar;](https://medium.com/@alexanderguardia1997/atomik-labz-promo-code-topqua-verified-30-off-storewide-discount-december-2026-e9ef5b410676?source=rss------data_science-5)
-- [Which AI crawlers the top 10,000 sites block: December 2026](https://medium.com/@crawlcheck/which-ai-crawlers-the-top-10-000-sites-block-december-2026-8c9450f98c28?source=rss------data_science-5)
-- [Who publishes llms.txt and who blocks AI crawlers, by type](https://medium.com/@crawlcheck/who-publishes-llms-txt-and-who-blocks-ai-crawlers-by-type-c9a5000bc4a7?source=rss------data_science-5)
-- [What To Expect During And After A Successful Body swap spell](https://medium.com/@doctorkhann1/what-to-expect-during-and-after-a-successful-body-swap-spell-1dcafe8f0ccc?source=rss------data_science-5)
-- [Antigravity CLI now works in Google Colab](https://medium.com/google-colab/antigravity-cli-now-works-in-google-colab-f72fc4d45d52?source=rss------data_science-5)
-- [The Future of Data Engineering: How AI Is Changing Data Pipelines](https://medium.com/@muneebtariq.1214/the-future-of-data-engineering-how-ai-is-changing-data-pipelines-5e9bbed19cc9?source=rss------data_science-5)
-- [Finding Small-Cap Stocks Using Quantitative Filters](https://medium.com/@axionquant/finding-small-cap-stocks-using-quantitative-filters-4102f4cbd9b5?source=rss------data_science-5)
-- [Spotify Wrapped is the only surveillance anyone screenshots and shares](https://medium.com/design-bootcamp/spotify-wrapped-is-the-only-surveillance-anyone-screenshots-and-shares-1571fd2dadac?source=rss------data_science-5)
-- [Barriers To Documentation](https://medium.com/@11theyefire/barriers-to-documentation-33b4d226fa1f?source=rss------data_science-5)
+- [AI won’t fix bad analytics — better data models will](https://medium.com/@thesandeepcodes/ai-wont-fix-bad-analytics-better-data-models-will-fbed37b51957?source=rss------data_science-5)
+- [What 45 Days of Tracking 150+ Tech Deals Revealed About Fake “List Price” Discounts](https://medium.com/@julio_87637/what-45-days-of-tracking-150-tech-deals-revealed-about-fake-list-price-discounts-69682566de28?source=rss------data_science-5)
+- [EUIJEONG’s Regime · The Print №16](https://euijeongsregime.medium.com/euijeongs-regime-the-print-16-278ffb854fec?source=rss------data_science-5)
+- [We Asked Engineers to Explain Their Own Pull Requests Without Looking at the Code. Half Couldn’t](https://medium.com/codeelevation/we-asked-engineers-to-explain-their-own-pull-requests-without-looking-at-the-code-half-couldnt-a55d676ccffb?source=rss------data_science-5)
+- [I Left a Bank Engineering Job for a Startup. The Bank Taught Me What the Startup Was Missing](https://medium.com/engineering-playbook/i-left-a-bank-engineering-job-for-a-startup-the-bank-taught-me-what-the-startup-was-missing-1fafd75a8519?source=rss------data_science-5)
+- [Our Team Stopped Doing Code Reviews for Two Weeks. We Expected More Bugs. We Got Something Else](https://medium.com/engineering-playbook/our-team-stopped-doing-code-reviews-for-two-weeks-we-expected-more-bugs-we-got-something-else-e1ac5c65f409?source=rss------data_science-5)
+- [I built a leakage-free gold price model. It still had three bugs.](https://medium.com/codetodeploy/i-built-a-leakage-free-gold-price-model-it-still-had-three-bugs-cba7ab6865a7?source=rss------data_science-5)
+- [My Best Engineer Had No Computer Science Degree. Our Hiring Committee Almost Rejected Him for It](https://medium.com/javarevisited/my-best-engineer-had-no-computer-science-degree-our-hiring-committee-almost-rejected-him-for-it-9088a6b0bee4?source=rss------data_science-5)
+- [My Best Engineer Got Fired for a Mistake Any of Us Could Have Made. I Didn’t Stop It](https://medium.com/engineering-playbook/my-best-engineer-got-fired-for-a-mistake-any-of-us-could-have-made-i-didnt-stop-it-3d27adae2fc1?source=rss------data_science-5)
+- [The Hackers Brought AI. The Government Switched to Phone Lines.](https://medium.com/illumination/the-hackers-brought-ai-the-government-switched-to-phone-lines-31b875593061?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
