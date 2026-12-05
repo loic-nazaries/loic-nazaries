@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [AI won’t fix bad analytics — better data models will](https://medium.com/@thesandeepcodes/ai-wont-fix-bad-analytics-better-data-models-will-fbed37b51957?source=rss------data_science-5)
-- [What 45 Days of Tracking 150+ Tech Deals Revealed About Fake “List Price” Discounts](https://medium.com/@julio_87637/what-45-days-of-tracking-150-tech-deals-revealed-about-fake-list-price-discounts-69682566de28?source=rss------data_science-5)
-- [EUIJEONG’s Regime · The Print №16](https://euijeongsregime.medium.com/euijeongs-regime-the-print-16-278ffb854fec?source=rss------data_science-5)
-- [We Asked Engineers to Explain Their Own Pull Requests Without Looking at the Code. Half Couldn’t](https://medium.com/codeelevation/we-asked-engineers-to-explain-their-own-pull-requests-without-looking-at-the-code-half-couldnt-a55d676ccffb?source=rss------data_science-5)
-- [I Left a Bank Engineering Job for a Startup. The Bank Taught Me What the Startup Was Missing](https://medium.com/engineering-playbook/i-left-a-bank-engineering-job-for-a-startup-the-bank-taught-me-what-the-startup-was-missing-1fafd75a8519?source=rss------data_science-5)
-- [Our Team Stopped Doing Code Reviews for Two Weeks. We Expected More Bugs. We Got Something Else](https://medium.com/engineering-playbook/our-team-stopped-doing-code-reviews-for-two-weeks-we-expected-more-bugs-we-got-something-else-e1ac5c65f409?source=rss------data_science-5)
-- [I built a leakage-free gold price model. It still had three bugs.](https://medium.com/codetodeploy/i-built-a-leakage-free-gold-price-model-it-still-had-three-bugs-cba7ab6865a7?source=rss------data_science-5)
-- [My Best Engineer Had No Computer Science Degree. Our Hiring Committee Almost Rejected Him for It](https://medium.com/javarevisited/my-best-engineer-had-no-computer-science-degree-our-hiring-committee-almost-rejected-him-for-it-9088a6b0bee4?source=rss------data_science-5)
-- [My Best Engineer Got Fired for a Mistake Any of Us Could Have Made. I Didn’t Stop It](https://medium.com/engineering-playbook/my-best-engineer-got-fired-for-a-mistake-any-of-us-could-have-made-i-didnt-stop-it-3d27adae2fc1?source=rss------data_science-5)
-- [The Hackers Brought AI. The Government Switched to Phone Lines.](https://medium.com/illumination/the-hackers-brought-ai-the-government-switched-to-phone-lines-31b875593061?source=rss------data_science-5)
+- [Why Is My Spark Job Slow? A Field Guide to Troubleshooting Databricks Performance](https://medium.com/@jithujosekokken/why-is-my-spark-job-slow-a-field-guide-to-troubleshooting-databricks-performance-8770ee111829?source=rss------data_science-5)
+- [DAILY SPRING DEVOTIONAL.](https://medium.com/@DailySpringDevotional/daily-spring-devotional-8326a2f07297?source=rss------data_science-5)
+- [How AI Predicts Student Academic Performance Using Machine Learning](https://medium.com/@ritika_72417/how-ai-predicts-student-academic-performance-using-machine-learning-f698a379fdff?source=rss------data_science-5)
+- [¿Dónde compras tus tortillas?](https://medium.com/@GamaSand/d%C3%B3nde-compras-tus-tortillas-291e5b8f47fd?source=rss------data_science-5)
+- [Convolution in the Fourier Basis Explained by A 1927 Lottery](https://medium.com/@arjunbhasin88/convolution-in-the-fourier-basis-explained-by-a-1927-lottery-43024e6ae093?source=rss------data_science-5)
+- [Which Advanced Program Is Right for You? Try These Five Festival Jobs](https://medium.com/@marketing.trippleone/which-advanced-program-is-right-for-you-try-these-five-festival-jobs-9a1943e3334c?source=rss------data_science-5)
+- [I Built 4 Sports Data Projects Alone. One Died. Here&#39;s What I Learned.](https://medium.com/@louiesuh/i-built-4-sports-data-projects-alone-one-died-heres-what-i-learned-6b5b651117ef?source=rss------data_science-5)
+- [I Stopped Watching Hacking Tutorials and Built These 5 Projects Instead](https://python.plainenglish.io/i-stopped-watching-hacking-tutorials-and-built-these-5-projects-instead-57df8348a9a1?source=rss------data_science-5)
+- [Your Data Knows You Better Than You Think!](https://medium.com/@laxmijamakhandi09/your-data-knows-you-better-than-you-think-ba411f183626?source=rss------data_science-5)
+- [Optimization — Part 1: What Is Optimization? Understanding Objective Functions](https://medium.com/@anupamapb/optimization-part-1-what-is-optimization-understanding-objective-functions-134c27358e7e?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
