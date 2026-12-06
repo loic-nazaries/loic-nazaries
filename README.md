@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Why Is My Spark Job Slow? A Field Guide to Troubleshooting Databricks Performance](https://medium.com/@jithujosekokken/why-is-my-spark-job-slow-a-field-guide-to-troubleshooting-databricks-performance-8770ee111829?source=rss------data_science-5)
-- [DAILY SPRING DEVOTIONAL.](https://medium.com/@DailySpringDevotional/daily-spring-devotional-8326a2f07297?source=rss------data_science-5)
-- [How AI Predicts Student Academic Performance Using Machine Learning](https://medium.com/@ritika_72417/how-ai-predicts-student-academic-performance-using-machine-learning-f698a379fdff?source=rss------data_science-5)
-- [¿Dónde compras tus tortillas?](https://medium.com/@GamaSand/d%C3%B3nde-compras-tus-tortillas-291e5b8f47fd?source=rss------data_science-5)
-- [Convolution in the Fourier Basis Explained by A 1927 Lottery](https://medium.com/@arjunbhasin88/convolution-in-the-fourier-basis-explained-by-a-1927-lottery-43024e6ae093?source=rss------data_science-5)
-- [Which Advanced Program Is Right for You? Try These Five Festival Jobs](https://medium.com/@marketing.trippleone/which-advanced-program-is-right-for-you-try-these-five-festival-jobs-9a1943e3334c?source=rss------data_science-5)
-- [I Built 4 Sports Data Projects Alone. One Died. Here&#39;s What I Learned.](https://medium.com/@louiesuh/i-built-4-sports-data-projects-alone-one-died-heres-what-i-learned-6b5b651117ef?source=rss------data_science-5)
-- [I Stopped Watching Hacking Tutorials and Built These 5 Projects Instead](https://python.plainenglish.io/i-stopped-watching-hacking-tutorials-and-built-these-5-projects-instead-57df8348a9a1?source=rss------data_science-5)
-- [Your Data Knows You Better Than You Think!](https://medium.com/@laxmijamakhandi09/your-data-knows-you-better-than-you-think-ba411f183626?source=rss------data_science-5)
-- [Optimization — Part 1: What Is Optimization? Understanding Objective Functions](https://medium.com/@anupamapb/optimization-part-1-what-is-optimization-understanding-objective-functions-134c27358e7e?source=rss------data_science-5)
+- [The Riskiest Analyst Job in 2027 Is at a Company That Won’t Use AI](https://medium.com/ai-analytics-diaries/the-riskiest-analyst-job-in-2027-is-at-a-company-that-wont-use-ai-4cdfc5ec0f2b?source=rss------data_science-5)
+- [We called F1&#39;s youngest champion in June. The market was right about one thing.](https://medium.com/@anilrao00/we-called-f1s-youngest-champion-in-june-the-market-was-right-about-one-thing-0a2ea12a0474?source=rss------data_science-5)
+- [I Built 7 AI Projects That Taught Me More Than 100 Tutorials](https://python.plainenglish.io/i-built-7-ai-projects-that-taught-me-more-than-100-tutorials-a3e2f06a4435?source=rss------data_science-5)
+- [I Timed 231 Medium Stories. Long Posts Only Worked in Publications.](https://medium.com/activated-thinker/i-timed-231-medium-stories-long-posts-only-worked-in-publications-9161d8c14b32?source=rss------data_science-5)
+- [Review: Sensibo Air PRO vs Cielo Breez Max — Which One Is Worth Your Money in 2026?](https://medium.com/@econex23/review-sensibo-air-pro-vs-cielo-breez-max-which-one-is-worth-your-money-in-2026-9a76483d9df3?source=rss------data_science-5)
+- [1 Million Satellites: SpaceX’s Genius AI Plan or a Space Junk Nightmare?](https://medium.datadriveninvestor.com/1-million-satellites-spacexs-genius-ai-plan-or-a-space-junk-nightmare-ece4b9899beb?source=rss------data_science-5)
+- [Memory as a Model: MeMo, the Architecture That Gives Knowledge a Model of Its Own](https://medium.com/programmed-iq/memory-as-a-model-memo-the-architecture-that-gives-knowledge-a-model-of-its-own-52726811b1b5?source=rss------data_science-5)
+- [MILITARY HOMECOMING  WHO WAS WAITING FOR HIM?! An Emotional Surprise Nobody Expected! ❤️](https://medium.com/@Soldierswatch/military-homecoming-who-was-waiting-for-him-an-emotional-surprise-nobody-expected-%EF%B8%8F-e37cc70041a0?source=rss------data_science-5)
+- [Military Homecoming  WHO DID HE JUST HUG?! A Mother’s Emotional Surprise! ❤️](https://medium.com/@Soldierswatch/military-homecoming-who-did-he-just-hug-a-mothers-emotional-surprise-%EF%B8%8F-d8ac1f1488dc?source=rss------data_science-5)
+- [MILITARY HOMECOMING  WHO WAS WAITING FOR THIS SOLDIER?! An Emotional Surprise Reunion! ❤️](https://medium.com/@Soldier_fallen_usa/military-homecoming-who-was-waiting-for-this-soldier-an-emotional-surprise-reunion-%EF%B8%8F-e8840a70addd?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
