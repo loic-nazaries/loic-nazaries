@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [The Riskiest Analyst Job in 2027 Is at a Company That Won’t Use AI](https://medium.com/ai-analytics-diaries/the-riskiest-analyst-job-in-2027-is-at-a-company-that-wont-use-ai-4cdfc5ec0f2b?source=rss------data_science-5)
-- [We called F1&#39;s youngest champion in June. The market was right about one thing.](https://medium.com/@anilrao00/we-called-f1s-youngest-champion-in-june-the-market-was-right-about-one-thing-0a2ea12a0474?source=rss------data_science-5)
-- [I Built 7 AI Projects That Taught Me More Than 100 Tutorials](https://python.plainenglish.io/i-built-7-ai-projects-that-taught-me-more-than-100-tutorials-a3e2f06a4435?source=rss------data_science-5)
-- [I Timed 231 Medium Stories. Long Posts Only Worked in Publications.](https://medium.com/activated-thinker/i-timed-231-medium-stories-long-posts-only-worked-in-publications-9161d8c14b32?source=rss------data_science-5)
-- [Review: Sensibo Air PRO vs Cielo Breez Max — Which One Is Worth Your Money in 2026?](https://medium.com/@econex23/review-sensibo-air-pro-vs-cielo-breez-max-which-one-is-worth-your-money-in-2026-9a76483d9df3?source=rss------data_science-5)
-- [1 Million Satellites: SpaceX’s Genius AI Plan or a Space Junk Nightmare?](https://medium.datadriveninvestor.com/1-million-satellites-spacexs-genius-ai-plan-or-a-space-junk-nightmare-ece4b9899beb?source=rss------data_science-5)
-- [Memory as a Model: MeMo, the Architecture That Gives Knowledge a Model of Its Own](https://medium.com/programmed-iq/memory-as-a-model-memo-the-architecture-that-gives-knowledge-a-model-of-its-own-52726811b1b5?source=rss------data_science-5)
-- [MILITARY HOMECOMING  WHO WAS WAITING FOR HIM?! An Emotional Surprise Nobody Expected! ❤️](https://medium.com/@Soldierswatch/military-homecoming-who-was-waiting-for-him-an-emotional-surprise-nobody-expected-%EF%B8%8F-e37cc70041a0?source=rss------data_science-5)
-- [Military Homecoming  WHO DID HE JUST HUG?! A Mother’s Emotional Surprise! ❤️](https://medium.com/@Soldierswatch/military-homecoming-who-did-he-just-hug-a-mothers-emotional-surprise-%EF%B8%8F-d8ac1f1488dc?source=rss------data_science-5)
-- [MILITARY HOMECOMING  WHO WAS WAITING FOR THIS SOLDIER?! An Emotional Surprise Reunion! ❤️](https://medium.com/@Soldier_fallen_usa/military-homecoming-who-was-waiting-for-this-soldier-an-emotional-surprise-reunion-%EF%B8%8F-e8840a70addd?source=rss------data_science-5)
+- [From B-Tree to TOAST: What Really Happens Inside PostgreSQL?](https://rajansahu713.medium.com/from-b-tree-to-toast-what-really-happens-inside-postgresql-346b44d20991?source=rss------data_science-5)
+- [— Ryfinite vs The World — Why Base Needed Its Own Super App](https://medium.com/@ibrahimdanamana/ryfinite-vs-the-world-why-base-needed-its-own-super-app-46ae607b23fc?source=rss------data_science-5)
+- [Making Sense of Meeting Silence](https://medium.com/@englishforisrael770/making-sense-of-meeting-silence-ae06ac25eecc?source=rss------data_science-5)
+- [Mission: Smuggle the Message — The Activation Functions of an Artificial Neural Network](https://medium.com/@shreyagorantla81/mission-smuggle-the-message-the-activation-functions-of-an-artificial-neural-network-2864329298f8?source=rss------data_science-5)
+- [What Einstein’s Index Notation Knows That NumPy Broadcasting Forgets](https://medium.com/@mathcube7/einstein-notation-numpy-broadcasting-d690ee29d2bf?source=rss------data_science-5)
+- [Run SQL on AWS using Amazon Athena](https://medium.com/@ritusantra/run-sql-on-aws-using-amazon-athena-1ebe4af7a7fb?source=rss------data_science-5)
+- [She Helped Change the Periodic Table: The Black Woman Whose Name Belongs in Scientific History](https://medium.com/foundation-of-african-americans-for-civic/she-helped-change-the-periodic-table-the-black-woman-whose-name-belongs-in-scientific-history-101c3eaea7e9?source=rss------data_science-5)
+- [No Interview Calls ? Check this if you’re making the same Mistakes I did](https://medium.com/@Sneha23/no-interview-calls-check-this-if-youre-making-the-same-mistakes-i-did-8cafbef218d8?source=rss------data_science-5)
+- [It Is Math, Not an Accusation](https://medium.com/@chrisbuijs/it-is-math-not-an-accusation-321bbe8cb80f?source=rss------data_science-5)
+- [Buy Now Pay Later: Costs, Rules, Tools | Breaking USA News](https://medium.com/@sumbalabbas45/buy-now-pay-later-costs-rules-tools-breaking-usa-news-71fa764d1a6c?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
