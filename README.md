@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [From B-Tree to TOAST: What Really Happens Inside PostgreSQL?](https://rajansahu713.medium.com/from-b-tree-to-toast-what-really-happens-inside-postgresql-346b44d20991?source=rss------data_science-5)
-- [— Ryfinite vs The World — Why Base Needed Its Own Super App](https://medium.com/@ibrahimdanamana/ryfinite-vs-the-world-why-base-needed-its-own-super-app-46ae607b23fc?source=rss------data_science-5)
-- [Making Sense of Meeting Silence](https://medium.com/@englishforisrael770/making-sense-of-meeting-silence-ae06ac25eecc?source=rss------data_science-5)
-- [Mission: Smuggle the Message — The Activation Functions of an Artificial Neural Network](https://medium.com/@shreyagorantla81/mission-smuggle-the-message-the-activation-functions-of-an-artificial-neural-network-2864329298f8?source=rss------data_science-5)
-- [What Einstein’s Index Notation Knows That NumPy Broadcasting Forgets](https://medium.com/@mathcube7/einstein-notation-numpy-broadcasting-d690ee29d2bf?source=rss------data_science-5)
-- [Run SQL on AWS using Amazon Athena](https://medium.com/@ritusantra/run-sql-on-aws-using-amazon-athena-1ebe4af7a7fb?source=rss------data_science-5)
-- [She Helped Change the Periodic Table: The Black Woman Whose Name Belongs in Scientific History](https://medium.com/foundation-of-african-americans-for-civic/she-helped-change-the-periodic-table-the-black-woman-whose-name-belongs-in-scientific-history-101c3eaea7e9?source=rss------data_science-5)
-- [No Interview Calls ? Check this if you’re making the same Mistakes I did](https://medium.com/@Sneha23/no-interview-calls-check-this-if-youre-making-the-same-mistakes-i-did-8cafbef218d8?source=rss------data_science-5)
-- [It Is Math, Not an Accusation](https://medium.com/@chrisbuijs/it-is-math-not-an-accusation-321bbe8cb80f?source=rss------data_science-5)
-- [Buy Now Pay Later: Costs, Rules, Tools | Breaking USA News](https://medium.com/@sumbalabbas45/buy-now-pay-later-costs-rules-tools-breaking-usa-news-71fa764d1a6c?source=rss------data_science-5)
+- [Building Event-Driven Data Products](https://medium.com/@philipplutz90/building-event-driven-data-products-9c7d56216f47?source=rss------data_science-5)
+- [People Are Quietly Building Businesses With AI. Here’s What They’re Selling](https://medium.com/@maryashoukataly/people-are-quietly-building-businesses-with-ai-heres-what-they-re-selling-f75922db0043?source=rss------data_science-5)
+- [Beyond Chatbots: How Indian Banks, Hospitals and Factories Are Quietly Putting GenAI to Work](https://medium.com/@aimanfathima89/beyond-chatbots-how-indian-banks-hospitals-and-factories-are-quietly-putting-genai-to-work-54620c25de5a?source=rss------data_science-5)
+- [Data Science in FinTech: Detecting Financial Fraud in Real Time Using Machine Learning](https://medium.com/@ezrakalekar184/data-science-in-fintech-detecting-financial-fraud-in-real-time-using-machine-learning-5dae491184d9?source=rss------data_science-5)
+- [AI Stack Course Online | Roadmap to Learn AI Technologies](https://medium.com/@harik.visualpath/ai-stack-course-online-roadmap-to-learn-ai-technologies-7269cdfc3a1e?source=rss------data_science-5)
+- [You Don’t Have to Build the Whole Data Success Program at Once](https://medium.com/data-success/you-dont-have-to-build-the-whole-data-success-program-at-once-133ef26f20cf?source=rss------data_science-5)
+- [Military Homecoming: His Family’s Reaction Says It All! ❤️](https://medium.com/@Militarycoming/military-homecoming-his-familys-reaction-says-it-all-%EF%B8%8F-16e63bb64cd7?source=rss------data_science-5)
+- [A Literature Search You Can Rerun in Twenty Minutes](https://medium.com/@paypalemaildilly/a-literature-search-you-can-rerun-in-twenty-minutes-129dff334246?source=rss------data_science-5)
+- [U.S. Navy Sailor Returns Home… His #Family’s Reaction Says EVERYTHING! ❤️](https://medium.com/@Militaryhomecoming/u-s-navy-sailor-returns-home-his-familys-reaction-says-everything-%EF%B8%8F-f31aa5955c8d?source=rss------data_science-5)
+- [I Tested Qwen4 and Qwen3.8 on My Mac for 12 Hours Straight. The Winner Wasn’t Close.](https://medium.com/data-science-collective/i-tested-qwen4-and-qwen3-8-on-my-mac-for-12-hours-straight-the-winner-wasnt-close-4a7ef688ee9e?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
