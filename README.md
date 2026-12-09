@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Building Event-Driven Data Products](https://medium.com/@philipplutz90/building-event-driven-data-products-9c7d56216f47?source=rss------data_science-5)
-- [People Are Quietly Building Businesses With AI. Here’s What They’re Selling](https://medium.com/@maryashoukataly/people-are-quietly-building-businesses-with-ai-heres-what-they-re-selling-f75922db0043?source=rss------data_science-5)
-- [Beyond Chatbots: How Indian Banks, Hospitals and Factories Are Quietly Putting GenAI to Work](https://medium.com/@aimanfathima89/beyond-chatbots-how-indian-banks-hospitals-and-factories-are-quietly-putting-genai-to-work-54620c25de5a?source=rss------data_science-5)
-- [Data Science in FinTech: Detecting Financial Fraud in Real Time Using Machine Learning](https://medium.com/@ezrakalekar184/data-science-in-fintech-detecting-financial-fraud-in-real-time-using-machine-learning-5dae491184d9?source=rss------data_science-5)
-- [AI Stack Course Online | Roadmap to Learn AI Technologies](https://medium.com/@harik.visualpath/ai-stack-course-online-roadmap-to-learn-ai-technologies-7269cdfc3a1e?source=rss------data_science-5)
-- [You Don’t Have to Build the Whole Data Success Program at Once](https://medium.com/data-success/you-dont-have-to-build-the-whole-data-success-program-at-once-133ef26f20cf?source=rss------data_science-5)
-- [Military Homecoming: His Family’s Reaction Says It All! ❤️](https://medium.com/@Militarycoming/military-homecoming-his-familys-reaction-says-it-all-%EF%B8%8F-16e63bb64cd7?source=rss------data_science-5)
-- [A Literature Search You Can Rerun in Twenty Minutes](https://medium.com/@paypalemaildilly/a-literature-search-you-can-rerun-in-twenty-minutes-129dff334246?source=rss------data_science-5)
-- [U.S. Navy Sailor Returns Home… His #Family’s Reaction Says EVERYTHING! ❤️](https://medium.com/@Militaryhomecoming/u-s-navy-sailor-returns-home-his-familys-reaction-says-everything-%EF%B8%8F-f31aa5955c8d?source=rss------data_science-5)
-- [I Tested Qwen4 and Qwen3.8 on My Mac for 12 Hours Straight. The Winner Wasn’t Close.](https://medium.com/data-science-collective/i-tested-qwen4-and-qwen3-8-on-my-mac-for-12-hours-straight-the-winner-wasnt-close-4a7ef688ee9e?source=rss------data_science-5)
+- [Beyond Toy CSVs: How Real-World Data Sprints Prepare You for Data Science Roles](https://medium.com/@solitairetraining/beyond-toy-csvs-how-real-world-data-sprints-prepare-you-for-data-science-roles-235d9436401e?source=rss------data_science-5)
+- [There Are Two Doors Left. Why Isn&#39;t Your Chance of Winning 50%?](https://medium.com/data-science-collective/there-are-two-doors-left-why-isnt-your-chance-of-winning-50-ef69b3d18f2e?source=rss------data_science-5)
+- [This BUY/SELL Indicator Comes with Stop-Loss and 3 Profit Targets — Worth Trying?](https://medium.com/@richu_1996/this-buy-sell-indicator-comes-with-stop-loss-and-3-profit-targets-worth-trying-d2e90f08198a?source=rss------data_science-5)
+- [Environmental Data Needs Context, Not Just Accuracy](https://kachi-shailesh.medium.com/environmental-data-needs-context-not-just-accuracy-a3003ae1427b?source=rss------data_science-5)
+- [Build Advanced Analytics Skills with Data Science Training in Ahmedabad](https://medium.com/@kummayank850/build-advanced-analytics-skills-with-data-science-training-in-ahmedabad-19671f6de7b2?source=rss------data_science-5)
+- [Dijital Ayak İziniz Bir Sayı Kümesine İndirgendiğinde: Denklemi Kuran Yapay Zeka ve Doğruluk…](https://medium.com/@yagmur.executive.coach/dijital-ayak-i%CC%87ziniz-bir-say%C4%B1-k%C3%BCmesine-i%CC%87ndirgendi%C4%9Finde-denklemi-kuran-yapay-zeka-ve-do%C4%9Fruluk-74bd1dd6b5ed?source=rss------data_science-5)
+- [AI Layoffs Just Left Tech. I Know Which Industry Is Next, Because I Helped Build Its Spreadsheets.](https://ai.plainenglish.io/ai-layoffs-just-left-tech-i-know-which-industry-is-next-because-i-helped-build-its-spreadsheets-8f06898f0d4f?source=rss------data_science-5)
+- [From Uncertainty to Intelligence: Probability, PCA and Embeddings in AI](https://yogsgehlot.medium.com/from-uncertainty-to-intelligence-probability-pca-and-embeddings-in-ai-a1f468756f3d?source=rss------data_science-5)
+- [Galton’s Heights, Pearson’s Fathers and Secrist’s Firms: The History of Regression to the Mean…](https://diogo-ribeiro-1975.medium.com/galtons-heights-pearson-s-fathers-and-secrist-s-firms-the-history-of-regression-to-the-mean-60afc94578b0?source=rss------data_science-5)
+- [Wall Street Wants Math Nerds Now](https://medium.com/@saadqureshi479/wall-street-wants-math-nerds-now-c1ed168cda28?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
