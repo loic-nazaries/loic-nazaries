@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Beyond Toy CSVs: How Real-World Data Sprints Prepare You for Data Science Roles](https://medium.com/@solitairetraining/beyond-toy-csvs-how-real-world-data-sprints-prepare-you-for-data-science-roles-235d9436401e?source=rss------data_science-5)
-- [There Are Two Doors Left. Why Isn&#39;t Your Chance of Winning 50%?](https://medium.com/data-science-collective/there-are-two-doors-left-why-isnt-your-chance-of-winning-50-ef69b3d18f2e?source=rss------data_science-5)
-- [This BUY/SELL Indicator Comes with Stop-Loss and 3 Profit Targets — Worth Trying?](https://medium.com/@richu_1996/this-buy-sell-indicator-comes-with-stop-loss-and-3-profit-targets-worth-trying-d2e90f08198a?source=rss------data_science-5)
-- [Environmental Data Needs Context, Not Just Accuracy](https://kachi-shailesh.medium.com/environmental-data-needs-context-not-just-accuracy-a3003ae1427b?source=rss------data_science-5)
-- [Build Advanced Analytics Skills with Data Science Training in Ahmedabad](https://medium.com/@kummayank850/build-advanced-analytics-skills-with-data-science-training-in-ahmedabad-19671f6de7b2?source=rss------data_science-5)
-- [Dijital Ayak İziniz Bir Sayı Kümesine İndirgendiğinde: Denklemi Kuran Yapay Zeka ve Doğruluk…](https://medium.com/@yagmur.executive.coach/dijital-ayak-i%CC%87ziniz-bir-say%C4%B1-k%C3%BCmesine-i%CC%87ndirgendi%C4%9Finde-denklemi-kuran-yapay-zeka-ve-do%C4%9Fruluk-74bd1dd6b5ed?source=rss------data_science-5)
-- [AI Layoffs Just Left Tech. I Know Which Industry Is Next, Because I Helped Build Its Spreadsheets.](https://ai.plainenglish.io/ai-layoffs-just-left-tech-i-know-which-industry-is-next-because-i-helped-build-its-spreadsheets-8f06898f0d4f?source=rss------data_science-5)
-- [From Uncertainty to Intelligence: Probability, PCA and Embeddings in AI](https://yogsgehlot.medium.com/from-uncertainty-to-intelligence-probability-pca-and-embeddings-in-ai-a1f468756f3d?source=rss------data_science-5)
-- [Galton’s Heights, Pearson’s Fathers and Secrist’s Firms: The History of Regression to the Mean…](https://diogo-ribeiro-1975.medium.com/galtons-heights-pearson-s-fathers-and-secrist-s-firms-the-history-of-regression-to-the-mean-60afc94578b0?source=rss------data_science-5)
-- [Wall Street Wants Math Nerds Now](https://medium.com/@saadqureshi479/wall-street-wants-math-nerds-now-c1ed168cda28?source=rss------data_science-5)
+- [Sports – History, Types and](https://medium.com/@sainathvathare/sports-history-types-and-65fe4f19d4c6?source=rss------data_science-5)
+- [Old Drugs, New Uses: How Data Is Powering Drug Repurposing](https://medium.com/@DrugsVault/old-drugs-new-uses-how-data-is-powering-drug-repurposing-1ac0140e9f18?source=rss------data_science-5)
+- [The Quantum Computing Threat to Encryption: Why NIST Is Rewriting the Rules of Digital Security](https://medium.com/@quantzen/the-quantum-computing-threat-to-encryption-why-nist-is-rewriting-the-rules-of-digital-security-05c6e06e18c5?source=rss------data_science-5)
+- [How I Automated Invoice Intake and Tracking Using AWS &lpar;S3, Textract, Bedrock LLM, Step Functions&rpar;…](https://medium.com/@virajjp/how-i-automated-invoice-intake-and-tracking-using-aws-s3-textract-bedrock-llm-step-functions-bee3ee53518a?source=rss------data_science-5)
+- [ChatGPT Took 80 Years to Build](https://medium.com/@saadqureshi479/chatgpt-took-80-years-to-build-17559eb03ae4?source=rss------data_science-5)
+- [From Zero Code to Neural Networks: AI Courses in Jaipur](https://medium.com/@creativeclilcks/from-zero-code-to-neural-networks-ai-courses-in-jaipur-1db07505b689?source=rss------data_science-5)
+- [Synthetic Data Has a Bigger Problem Than Data Scarcity](https://medium.com/@yasmitamazumder714/synthetic-data-has-a-bigger-problem-than-data-scarcity-ddb5e502058e?source=rss------data_science-5)
+- [My LIA Journey: Five Things I Learned Beyond the Classroom](https://medium.com/@31asatineha/my-lia-journey-five-things-i-learned-beyond-the-classroom-66af3bd6e620?source=rss------data_science-5)
+- [Does Dixon-Coles Work Better in Low-Scoring Football Leagues?](https://medium.com/@nandapieri/does-dixon-coles-work-better-in-low-scoring-football-leagues-b0c621157e84?source=rss------data_science-5)
+- [Text-to-SQL Scores 91% on the Benchmark and 21% on the Enterprise Version.](https://medium.com/@technovaworldai/text-to-sql-scores-91-on-the-benchmark-and-21-on-the-enterprise-version-7f44baebdb2d?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
