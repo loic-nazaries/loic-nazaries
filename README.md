@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Sports – History, Types and](https://medium.com/@sainathvathare/sports-history-types-and-65fe4f19d4c6?source=rss------data_science-5)
-- [Old Drugs, New Uses: How Data Is Powering Drug Repurposing](https://medium.com/@DrugsVault/old-drugs-new-uses-how-data-is-powering-drug-repurposing-1ac0140e9f18?source=rss------data_science-5)
-- [The Quantum Computing Threat to Encryption: Why NIST Is Rewriting the Rules of Digital Security](https://medium.com/@quantzen/the-quantum-computing-threat-to-encryption-why-nist-is-rewriting-the-rules-of-digital-security-05c6e06e18c5?source=rss------data_science-5)
-- [How I Automated Invoice Intake and Tracking Using AWS &lpar;S3, Textract, Bedrock LLM, Step Functions&rpar;…](https://medium.com/@virajjp/how-i-automated-invoice-intake-and-tracking-using-aws-s3-textract-bedrock-llm-step-functions-bee3ee53518a?source=rss------data_science-5)
-- [ChatGPT Took 80 Years to Build](https://medium.com/@saadqureshi479/chatgpt-took-80-years-to-build-17559eb03ae4?source=rss------data_science-5)
-- [From Zero Code to Neural Networks: AI Courses in Jaipur](https://medium.com/@creativeclilcks/from-zero-code-to-neural-networks-ai-courses-in-jaipur-1db07505b689?source=rss------data_science-5)
-- [Synthetic Data Has a Bigger Problem Than Data Scarcity](https://medium.com/@yasmitamazumder714/synthetic-data-has-a-bigger-problem-than-data-scarcity-ddb5e502058e?source=rss------data_science-5)
-- [My LIA Journey: Five Things I Learned Beyond the Classroom](https://medium.com/@31asatineha/my-lia-journey-five-things-i-learned-beyond-the-classroom-66af3bd6e620?source=rss------data_science-5)
-- [Does Dixon-Coles Work Better in Low-Scoring Football Leagues?](https://medium.com/@nandapieri/does-dixon-coles-work-better-in-low-scoring-football-leagues-b0c621157e84?source=rss------data_science-5)
-- [Text-to-SQL Scores 91% on the Benchmark and 21% on the Enterprise Version.](https://medium.com/@technovaworldai/text-to-sql-scores-91-on-the-benchmark-and-21-on-the-enterprise-version-7f44baebdb2d?source=rss------data_science-5)
+- [Getting Pinnacle odds after the public API closed: closing lines and CLV in Python](https://medium.com/@support_82213/getting-pinnacle-odds-after-the-public-api-closed-closing-lines-and-clv-in-python-377704a2d2b7?source=rss------data_science-5)
+- [Your AI Agent’s Judge Might Be Grading the Wrong Thing](https://medium.com/@subhamkumar754489/your-ai-agents-judge-might-be-grading-the-wrong-thing-f2d898eb8800?source=rss------data_science-5)
+- [How to Evaluate an AI Agent: Grade Against Known Answers, Then Count Cost per Completed Task](https://medium.com/@brian-curry-research/how-to-evaluate-an-ai-agent-grade-against-known-answers-then-count-cost-per-completed-task-93a71ecc09bc?source=rss------data_science-5)
+- [Prompting Inequality](https://medium.com/@ramkrishnakulkarni08/prompting-inequality-58b83fb79f1d?source=rss------data_science-5)
+- [Built in Kansas City: Vector1 Lab, Ag and Commodity Forecasts Sealed Before Release and Graded in…](https://medium.com/@brian-curry-research/built-in-kansas-city-vector1-lab-ag-and-commodity-forecasts-sealed-before-release-and-graded-in-1ea03ec11fe4?source=rss------data_science-5)
+- [Why Does a Pencil Look Bent When Placed in Water?](https://medium.com/@physicsfundamenatls42/why-does-a-pencil-look-bent-when-placed-in-water-6e5d12d66cb9?source=rss------data_science-5)
+- [Your Data Pipeline Missed 7 Days of Data. How Would You Recover?](https://medium.com/@phaneendrawrites/your-data-pipeline-missed-7-days-of-data-how-would-you-recover-0c575ce3a668?source=rss------data_science-5)
+- [You Think Aging Is About Wrinkles. You’re Missing the Real Story.](https://medium.com/@linadding/you-think-aging-is-about-wrinkles-youre-missing-the-real-story-f1d0ba90897b?source=rss------data_science-5)
+- [Why Your Kubernetes AI &amp; Batch Clusters Need Both Kueue and Karpenter](https://medium.com/@chiheb.mhamdi/why-your-kubernetes-ai-batch-clusters-need-both-kueue-and-karpenter-fd47d2bd3a45?source=rss------data_science-5)
+- [We Changed an AI’s Internal States. Here’s How We Checked What Actually Changed.](https://dmp12.medium.com/we-changed-an-ais-internal-states-here-s-how-we-checked-what-actually-changed-d7d7a6b11239?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
