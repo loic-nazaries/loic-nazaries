@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Getting Pinnacle odds after the public API closed: closing lines and CLV in Python](https://medium.com/@support_82213/getting-pinnacle-odds-after-the-public-api-closed-closing-lines-and-clv-in-python-377704a2d2b7?source=rss------data_science-5)
-- [Your AI Agent’s Judge Might Be Grading the Wrong Thing](https://medium.com/@subhamkumar754489/your-ai-agents-judge-might-be-grading-the-wrong-thing-f2d898eb8800?source=rss------data_science-5)
-- [How to Evaluate an AI Agent: Grade Against Known Answers, Then Count Cost per Completed Task](https://medium.com/@brian-curry-research/how-to-evaluate-an-ai-agent-grade-against-known-answers-then-count-cost-per-completed-task-93a71ecc09bc?source=rss------data_science-5)
-- [Prompting Inequality](https://medium.com/@ramkrishnakulkarni08/prompting-inequality-58b83fb79f1d?source=rss------data_science-5)
-- [Built in Kansas City: Vector1 Lab, Ag and Commodity Forecasts Sealed Before Release and Graded in…](https://medium.com/@brian-curry-research/built-in-kansas-city-vector1-lab-ag-and-commodity-forecasts-sealed-before-release-and-graded-in-1ea03ec11fe4?source=rss------data_science-5)
-- [Why Does a Pencil Look Bent When Placed in Water?](https://medium.com/@physicsfundamenatls42/why-does-a-pencil-look-bent-when-placed-in-water-6e5d12d66cb9?source=rss------data_science-5)
-- [Your Data Pipeline Missed 7 Days of Data. How Would You Recover?](https://medium.com/@phaneendrawrites/your-data-pipeline-missed-7-days-of-data-how-would-you-recover-0c575ce3a668?source=rss------data_science-5)
-- [You Think Aging Is About Wrinkles. You’re Missing the Real Story.](https://medium.com/@linadding/you-think-aging-is-about-wrinkles-youre-missing-the-real-story-f1d0ba90897b?source=rss------data_science-5)
-- [Why Your Kubernetes AI &amp; Batch Clusters Need Both Kueue and Karpenter](https://medium.com/@chiheb.mhamdi/why-your-kubernetes-ai-batch-clusters-need-both-kueue-and-karpenter-fd47d2bd3a45?source=rss------data_science-5)
-- [We Changed an AI’s Internal States. Here’s How We Checked What Actually Changed.](https://dmp12.medium.com/we-changed-an-ais-internal-states-here-s-how-we-checked-what-actually-changed-d7d7a6b11239?source=rss------data_science-5)
+- [Laporan Praktikum Big Data: Unsupervised Learning &amp; Segmentasi Pelanggan dengan K-Means Clustering](https://medium.com/@cahyoadi_16983/laporan-praktikum-big-data-unsupervised-learning-segmentasi-pelanggan-dengan-k-means-clustering-b8956d112c43?source=rss------data_science-5)
+- [AI Visibility Tracking Tools: Five Questions to Ask Before You Buy, With a Python Test of How Much…](https://medium.com/@brian-curry-research/ai-visibility-tracking-tools-five-questions-to-ask-before-you-buy-with-a-python-test-of-how-much-3e394b2257e3?source=rss------data_science-5)
+- [When Time Becomes the Bottleneck: Understanding and Solving Timestamp Skew in Apache Spark — PART…](https://medium.com/@anupamk36/when-time-becomes-the-bottleneck-understanding-and-solving-timestamp-skew-in-apache-spark-part-9ac7d0a86257?source=rss------data_science-5)
+- [Day #13 of Learning Python for Machine Learning and Data Science](https://python.plainenglish.io/day-13-of-learning-python-for-machine-learning-and-data-science-b2fbd18789af?source=rss------data_science-5)
+- [Christmas Special IT Training Offers 2026 in Electronic City, Bangalore](https://medium.com/@gokulemexo/christmas-special-it-training-offers-2026-in-electronic-city-bangalore-5d5af326439a?source=rss------data_science-5)
+- [Data Structure for Data Science](https://medium.com/@yusnaj21/data-structure-for-data-science-c88c0e6a16ed?source=rss------data_science-5)
+- [NVIDIA’s 14B Model Beat Its Coding Teacher: A NeurIPS 2026 Best Paper, Explained](https://pub.towardsai.net/nvidias-14b-model-beat-its-coding-teacher-a-neurips-2026-best-paper-explained-65bccb7a4fd4?source=rss------data_science-5)
+- [ChatGPT’s Real Water Bill Isn’t on the Meter](https://byasherwood.medium.com/chatgpts-real-water-bill-isn-t-on-the-meter-d8e98e2f1a86?source=rss------data_science-5)
+- [Anthropic’s Model 7 Hid Test Failures. What Its Risk Report Reveals](https://medium.com/@chhinsoportrakhou/anthropics-model-7-hid-test-failures-what-its-risk-report-reveals-84c579d15f1e?source=rss------data_science-5)
+- [What happens when an insulin pump stops at 2 AM? I rebuilt a Cambridge diabetes model to find out](https://medium.com/@hafsashahid_53973/what-happens-when-an-insulin-pump-stops-at-2-am-i-rebuilt-a-cambridge-diabetes-model-to-find-out-7f947b38625a?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
