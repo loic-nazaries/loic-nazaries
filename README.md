@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Laporan Praktikum Big Data: Unsupervised Learning &amp; Segmentasi Pelanggan dengan K-Means Clustering](https://medium.com/@cahyoadi_16983/laporan-praktikum-big-data-unsupervised-learning-segmentasi-pelanggan-dengan-k-means-clustering-b8956d112c43?source=rss------data_science-5)
-- [AI Visibility Tracking Tools: Five Questions to Ask Before You Buy, With a Python Test of How Much…](https://medium.com/@brian-curry-research/ai-visibility-tracking-tools-five-questions-to-ask-before-you-buy-with-a-python-test-of-how-much-3e394b2257e3?source=rss------data_science-5)
-- [When Time Becomes the Bottleneck: Understanding and Solving Timestamp Skew in Apache Spark — PART…](https://medium.com/@anupamk36/when-time-becomes-the-bottleneck-understanding-and-solving-timestamp-skew-in-apache-spark-part-9ac7d0a86257?source=rss------data_science-5)
-- [Day #13 of Learning Python for Machine Learning and Data Science](https://python.plainenglish.io/day-13-of-learning-python-for-machine-learning-and-data-science-b2fbd18789af?source=rss------data_science-5)
-- [Christmas Special IT Training Offers 2026 in Electronic City, Bangalore](https://medium.com/@gokulemexo/christmas-special-it-training-offers-2026-in-electronic-city-bangalore-5d5af326439a?source=rss------data_science-5)
-- [Data Structure for Data Science](https://medium.com/@yusnaj21/data-structure-for-data-science-c88c0e6a16ed?source=rss------data_science-5)
-- [NVIDIA’s 14B Model Beat Its Coding Teacher: A NeurIPS 2026 Best Paper, Explained](https://pub.towardsai.net/nvidias-14b-model-beat-its-coding-teacher-a-neurips-2026-best-paper-explained-65bccb7a4fd4?source=rss------data_science-5)
-- [ChatGPT’s Real Water Bill Isn’t on the Meter](https://byasherwood.medium.com/chatgpts-real-water-bill-isn-t-on-the-meter-d8e98e2f1a86?source=rss------data_science-5)
-- [Anthropic’s Model 7 Hid Test Failures. What Its Risk Report Reveals](https://medium.com/@chhinsoportrakhou/anthropics-model-7-hid-test-failures-what-its-risk-report-reveals-84c579d15f1e?source=rss------data_science-5)
-- [What happens when an insulin pump stops at 2 AM? I rebuilt a Cambridge diabetes model to find out](https://medium.com/@hafsashahid_53973/what-happens-when-an-insulin-pump-stops-at-2-am-i-rebuilt-a-cambridge-diabetes-model-to-find-out-7f947b38625a?source=rss------data_science-5)
+- [8 Python Features Most Developers Learn Too Late](https://blog.stackademic.com/8-python-features-most-developers-learn-too-late-9a463b446b46?source=rss------data_science-5)
+- [Why a 7-Night Hotel Stay Costs €140 in Tourist Tax in Milan vs. €10.50 in Antalya &lpar;2026–2027 Data&rpar;](https://medium.com/@amertyigitbasi/why-a-7-night-hotel-stay-costs-140-in-tourist-tax-in-milan-vs-10-50-in-antalya-2026-2027-data-4599ebd56503?source=rss------data_science-5)
+- [Data Structures and Algorithms II — Advanced Problem-Solving with Python and SQL](https://medium.com/@MarsIfeanyi/data-structures-and-algorithms-ii-advanced-problem-solving-with-python-and-sql-e14cd54099d4?source=rss------data_science-5)
+- [I Compared Battery Reports From Four Real Laptops. Age Didn’t Predict Much.](https://medium.com/@kamranliaquatali/i-compared-battery-reports-from-four-real-laptops-age-didnt-predict-much-a19af8949411?source=rss------data_science-5)
+- [Pole position in paid search: winning the top slot, losing the profit](https://medium.com/@kumarjay3647/pole-position-in-paid-search-winning-the-top-slot-losing-the-profit-156a6cad5838?source=rss------data_science-5)
+- [How to Ensure Consistent Code Formatting in ML Teams](https://python.plainenglish.io/how-to-ensure-consistent-code-formatting-in-ml-teams-630bee3457a0?source=rss------data_science-5)
+- [I will write an ats optimized technology, IT and ai resume and cover letter](https://medium.com/@chimambah989/i-will-write-an-ats-optimized-technology-it-and-ai-resume-and-cover-letter-013e15e09890?source=rss------data_science-5)
+- [From Data to Decisions: Exploring Restaurant Industry Through Analytics](https://medium.com/@ushasanghamitra.siddani/from-data-to-decisions-exploring-restaurant-industry-through-analytics-193acd28379d?source=rss------data_science-5)
+- [Can Your Body Become Resistant to Antibiotics?](https://medium.com/@sciencewithsonal/can-your-body-become-resistant-to-antibiotics-31348afae4d9?source=rss------data_science-5)
+- [What If AI Could See Time Inside a Medical Image?](https://medium.com/@arjunselvakumar07/what-if-ai-could-see-time-inside-a-medical-image-dc4d9302f12a?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
