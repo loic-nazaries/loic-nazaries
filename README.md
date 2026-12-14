@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [8 Python Features Most Developers Learn Too Late](https://blog.stackademic.com/8-python-features-most-developers-learn-too-late-9a463b446b46?source=rss------data_science-5)
-- [Why a 7-Night Hotel Stay Costs €140 in Tourist Tax in Milan vs. €10.50 in Antalya &lpar;2026–2027 Data&rpar;](https://medium.com/@amertyigitbasi/why-a-7-night-hotel-stay-costs-140-in-tourist-tax-in-milan-vs-10-50-in-antalya-2026-2027-data-4599ebd56503?source=rss------data_science-5)
-- [Data Structures and Algorithms II — Advanced Problem-Solving with Python and SQL](https://medium.com/@MarsIfeanyi/data-structures-and-algorithms-ii-advanced-problem-solving-with-python-and-sql-e14cd54099d4?source=rss------data_science-5)
-- [I Compared Battery Reports From Four Real Laptops. Age Didn’t Predict Much.](https://medium.com/@kamranliaquatali/i-compared-battery-reports-from-four-real-laptops-age-didnt-predict-much-a19af8949411?source=rss------data_science-5)
-- [Pole position in paid search: winning the top slot, losing the profit](https://medium.com/@kumarjay3647/pole-position-in-paid-search-winning-the-top-slot-losing-the-profit-156a6cad5838?source=rss------data_science-5)
-- [How to Ensure Consistent Code Formatting in ML Teams](https://python.plainenglish.io/how-to-ensure-consistent-code-formatting-in-ml-teams-630bee3457a0?source=rss------data_science-5)
-- [I will write an ats optimized technology, IT and ai resume and cover letter](https://medium.com/@chimambah989/i-will-write-an-ats-optimized-technology-it-and-ai-resume-and-cover-letter-013e15e09890?source=rss------data_science-5)
-- [From Data to Decisions: Exploring Restaurant Industry Through Analytics](https://medium.com/@ushasanghamitra.siddani/from-data-to-decisions-exploring-restaurant-industry-through-analytics-193acd28379d?source=rss------data_science-5)
-- [Can Your Body Become Resistant to Antibiotics?](https://medium.com/@sciencewithsonal/can-your-body-become-resistant-to-antibiotics-31348afae4d9?source=rss------data_science-5)
-- [What If AI Could See Time Inside a Medical Image?](https://medium.com/@arjunselvakumar07/what-if-ai-could-see-time-inside-a-medical-image-dc4d9302f12a?source=rss------data_science-5)
+- [Et si vous vous laissiez tenter par une belle lecture ?](https://medium.com/@vickyjatche/et-si-vous-vous-laissiez-tenter-par-une-belle-lecture-43d686ffa0eb?source=rss------data_science-5)
+- [Ready to Speak a New Language? Discover New Opportunities Through Language Learning](https://medium.com/@nextleapeducation/ready-to-speak-a-new-language-discover-new-opportunities-through-language-learning-8cb908b534c6?source=rss------data_science-5)
+- [Mastering Three.js &lpar;Part 3&rpar;: Load Your First 3D Model](https://medium.com/@christopher.hiroki.zoritch/mastering-three-js-part-3-load-your-first-3d-model-d6cebbb188ca?source=rss------data_science-5)
+- [57B Stored, 3B Used: The MoE Maths Inside Qwen4](https://medium.com/@rajeshmane711/57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467?source=rss------data_science-5)
+- [Understanding Supervised Learning: A Beginner’s Guide with Practical Examples](https://medium.com/@anuragbarai005/understanding-supervised-learning-a-beginners-guide-with-practical-examples-b014fa97700d?source=rss------data_science-5)
+- [Would You Trust an AI Assistant With Your Sales Report?](https://jordanvillon.medium.com/would-you-trust-an-ai-assistant-with-your-sales-report-c9f15b64a2aa?source=rss------data_science-5)
+- [Digital Privacy Exist in the Age of Artificial Intelligence?](https://medium.com/@muhammad50445044/digital-privacy-exist-in-the-age-of-artificial-intelligence-a4914609084c?source=rss------data_science-5)
+- [California Just Made Your Data Team a Witness in Every AI Layoff](https://ai.plainenglish.io/california-just-made-your-data-team-a-witness-in-every-ai-layoff-87b68ddbd244?source=rss------data_science-5)
+- [Can I Become a Data Engineer in 3 Months?](https://medium.com/@cs.merlin2113/can-i-become-a-data-engineer-in-3-months-e0bd012aa02f?source=rss------data_science-5)
+- [The Only Constant in Data Engineering Is Upstream Change](https://dataexpert.medium.com/the-only-constant-in-data-engineering-is-upstream-change-49683ab4f75e?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
