@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Et si vous vous laissiez tenter par une belle lecture ?](https://medium.com/@vickyjatche/et-si-vous-vous-laissiez-tenter-par-une-belle-lecture-43d686ffa0eb?source=rss------data_science-5)
-- [Ready to Speak a New Language? Discover New Opportunities Through Language Learning](https://medium.com/@nextleapeducation/ready-to-speak-a-new-language-discover-new-opportunities-through-language-learning-8cb908b534c6?source=rss------data_science-5)
-- [Mastering Three.js &lpar;Part 3&rpar;: Load Your First 3D Model](https://medium.com/@christopher.hiroki.zoritch/mastering-three-js-part-3-load-your-first-3d-model-d6cebbb188ca?source=rss------data_science-5)
-- [57B Stored, 3B Used: The MoE Maths Inside Qwen4](https://medium.com/@rajeshmane711/57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467?source=rss------data_science-5)
-- [Understanding Supervised Learning: A Beginner’s Guide with Practical Examples](https://medium.com/@anuragbarai005/understanding-supervised-learning-a-beginners-guide-with-practical-examples-b014fa97700d?source=rss------data_science-5)
-- [Would You Trust an AI Assistant With Your Sales Report?](https://jordanvillon.medium.com/would-you-trust-an-ai-assistant-with-your-sales-report-c9f15b64a2aa?source=rss------data_science-5)
-- [Digital Privacy Exist in the Age of Artificial Intelligence?](https://medium.com/@muhammad50445044/digital-privacy-exist-in-the-age-of-artificial-intelligence-a4914609084c?source=rss------data_science-5)
-- [California Just Made Your Data Team a Witness in Every AI Layoff](https://ai.plainenglish.io/california-just-made-your-data-team-a-witness-in-every-ai-layoff-87b68ddbd244?source=rss------data_science-5)
-- [Can I Become a Data Engineer in 3 Months?](https://medium.com/@cs.merlin2113/can-i-become-a-data-engineer-in-3-months-e0bd012aa02f?source=rss------data_science-5)
-- [The Only Constant in Data Engineering Is Upstream Change](https://dataexpert.medium.com/the-only-constant-in-data-engineering-is-upstream-change-49683ab4f75e?source=rss------data_science-5)
+- [My AI Oversight Detector Failed. So I Tested Whether a Better Experiment Was Feasible.](https://levelup.gitconnected.com/my-ai-oversight-detector-failed-so-i-tested-whether-a-better-experiment-was-feasible-4cbc4fe1e261?source=rss------data_science-5)
+- [How Machine Learning Actually Works: From Data to Predictions](https://medium.com/@ronit.u.2005/how-machine-learning-actually-works-from-data-to-predictions-4e0ce806e957?source=rss------data_science-5)
+- [Python — The hero tool for Data Analytics](https://medium.com/@priyaratnakar666/python-the-hero-tool-for-data-analytics-22daed605962?source=rss------data_science-5)
+- [The Hidden Trap in Machine Learning: Understanding Data Leakage and Its Impact on Model Performance](https://medium.com/@mohdhussain-khan/the-hidden-trap-in-machine-learning-understanding-data-leakage-and-its-impact-on-model-performance-4b3caebc4721?source=rss------data_science-5)
+- [How Do Companies Know What You’ll Buy Before You Do?](https://medium.com/@tabrez1021_23756/how-do-companies-know-what-youll-buy-before-you-do-77ff9a4c89e8?source=rss------data_science-5)
+- [Why Do We Trust AI So Easily? The Psychology Behind Believing Machines](https://medium.com/@vedant.dahake/why-do-we-trust-ai-so-easily-the-psychology-behind-believing-machines-c723516d4fe8?source=rss------data_science-5)
+- [Chi-square test explained, with a worked R example](https://mattgencer.medium.com/chi-square-test-explained-with-a-worked-r-example-3c5e305074db?source=rss------data_science-5)
+- [The data science of job hunting: Did I apply for the right roles, anyway?](https://medium.com/@kenneth.agregaard.jensen/the-data-science-of-job-hunting-did-i-apply-for-the-right-roles-anyway-feb3d327ccf2?source=rss------data_science-5)
+- [SQL, Python and the Many Ways My Notebook Tried to Test My Patience](https://medium.com/@hikmotolalere/sql-python-and-the-many-ways-my-notebook-tried-to-test-my-patience-f913f93aadbf?source=rss------data_science-5)
+- [Same Data, Different Truths](https://medium.com/@singhnikita9922/same-data-different-truths-cfc28cf6de2c?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
