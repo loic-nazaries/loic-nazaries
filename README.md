@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [My AI Oversight Detector Failed. So I Tested Whether a Better Experiment Was Feasible.](https://levelup.gitconnected.com/my-ai-oversight-detector-failed-so-i-tested-whether-a-better-experiment-was-feasible-4cbc4fe1e261?source=rss------data_science-5)
-- [How Machine Learning Actually Works: From Data to Predictions](https://medium.com/@ronit.u.2005/how-machine-learning-actually-works-from-data-to-predictions-4e0ce806e957?source=rss------data_science-5)
-- [Python — The hero tool for Data Analytics](https://medium.com/@priyaratnakar666/python-the-hero-tool-for-data-analytics-22daed605962?source=rss------data_science-5)
-- [The Hidden Trap in Machine Learning: Understanding Data Leakage and Its Impact on Model Performance](https://medium.com/@mohdhussain-khan/the-hidden-trap-in-machine-learning-understanding-data-leakage-and-its-impact-on-model-performance-4b3caebc4721?source=rss------data_science-5)
-- [How Do Companies Know What You’ll Buy Before You Do?](https://medium.com/@tabrez1021_23756/how-do-companies-know-what-youll-buy-before-you-do-77ff9a4c89e8?source=rss------data_science-5)
-- [Why Do We Trust AI So Easily? The Psychology Behind Believing Machines](https://medium.com/@vedant.dahake/why-do-we-trust-ai-so-easily-the-psychology-behind-believing-machines-c723516d4fe8?source=rss------data_science-5)
-- [Chi-square test explained, with a worked R example](https://mattgencer.medium.com/chi-square-test-explained-with-a-worked-r-example-3c5e305074db?source=rss------data_science-5)
-- [The data science of job hunting: Did I apply for the right roles, anyway?](https://medium.com/@kenneth.agregaard.jensen/the-data-science-of-job-hunting-did-i-apply-for-the-right-roles-anyway-feb3d327ccf2?source=rss------data_science-5)
-- [SQL, Python and the Many Ways My Notebook Tried to Test My Patience](https://medium.com/@hikmotolalere/sql-python-and-the-many-ways-my-notebook-tried-to-test-my-patience-f913f93aadbf?source=rss------data_science-5)
-- [Same Data, Different Truths](https://medium.com/@singhnikita9922/same-data-different-truths-cfc28cf6de2c?source=rss------data_science-5)
+- [Mumbai Data Atlas: An Open, Validated Dataset Library for Mumbai’s Transit and Urban Data](https://medium.com/@urbionic.official/mumbai-data-atlas-an-open-validated-dataset-library-for-mumbais-transit-and-urban-data-939a49071b0d?source=rss------data_science-5)
+- [From Messy Data to House Price Predictions](https://medium.com/@mansibramta12/from-messy-data-to-house-price-predictions-2497c9711580?source=rss------data_science-5)
+- [Python Development Company in Rajpura](https://medium.com/@erginoustechnologies1/python-development-company-in-rajpura-3da1516eb120?source=rss------data_science-5)
+- [Beyond the Swarm: Designing Enterprise-Grade Multi-Agent and Data Visualization Architectures with…](https://nuttanan22.medium.com/beyond-the-swarm-designing-enterprise-grade-multi-agent-and-data-visualization-architectures-with-18c403e7132c?source=rss------data_science-5)
+- [AI Disaster Recovery: Why Restoring Agents From Backup Falls Short](https://levelup.gitconnected.com/ai-disaster-recovery-why-restoring-agents-from-backup-falls-short-0563b156ff18?source=rss------data_science-5)
+- [Beyond y = mx + c](https://medium.com/@mansibramta12/beyond-y-mx-c-431148988dd8?source=rss------data_science-5)
+- [The Python Debugging Tools I Wish I Had Started Using Earlier](https://medium.com/codetodeploy/the-python-debugging-tools-i-wish-i-had-started-using-earlier-b54c19098fb8?source=rss------data_science-5)
+- [Building AI-Ready Pharma Data Ecosystems: 5 Leading Data Engineering Partners to Watch](https://medium.com/@dipti26810/building-ai-ready-pharma-data-ecosystems-5-leading-data-engineering-partners-to-watch-52718bbe17a9?source=rss------data_science-5)
+- [iPAS AI應用規劃師怎麼考？考題、適合對象與準備方式](https://medium.com/%E6%B1%BA%E7%AD%96%E6%9C%89%E6%95%B8/ipas-ai%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB%E6%80%8E%E9%BA%BC%E8%80%83-%E8%80%83%E9%A1%8C-%E9%81%A9%E5%90%88%E5%B0%8D%E8%B1%A1%E8%88%87%E6%BA%96%E5%82%99%E6%96%B9%E5%BC%8F-bffcf83ab770?source=rss------data_science-5)
+- [PILUX Trading Bot](https://medium.com/@webgaurdprotocol/pilux-trading-bot-cc3aa0090f64?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
