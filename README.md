@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Mumbai Data Atlas: An Open, Validated Dataset Library for Mumbai’s Transit and Urban Data](https://medium.com/@urbionic.official/mumbai-data-atlas-an-open-validated-dataset-library-for-mumbais-transit-and-urban-data-939a49071b0d?source=rss------data_science-5)
-- [From Messy Data to House Price Predictions](https://medium.com/@mansibramta12/from-messy-data-to-house-price-predictions-2497c9711580?source=rss------data_science-5)
-- [Python Development Company in Rajpura](https://medium.com/@erginoustechnologies1/python-development-company-in-rajpura-3da1516eb120?source=rss------data_science-5)
-- [Beyond the Swarm: Designing Enterprise-Grade Multi-Agent and Data Visualization Architectures with…](https://nuttanan22.medium.com/beyond-the-swarm-designing-enterprise-grade-multi-agent-and-data-visualization-architectures-with-18c403e7132c?source=rss------data_science-5)
-- [AI Disaster Recovery: Why Restoring Agents From Backup Falls Short](https://levelup.gitconnected.com/ai-disaster-recovery-why-restoring-agents-from-backup-falls-short-0563b156ff18?source=rss------data_science-5)
-- [Beyond y = mx + c](https://medium.com/@mansibramta12/beyond-y-mx-c-431148988dd8?source=rss------data_science-5)
-- [The Python Debugging Tools I Wish I Had Started Using Earlier](https://medium.com/codetodeploy/the-python-debugging-tools-i-wish-i-had-started-using-earlier-b54c19098fb8?source=rss------data_science-5)
-- [Building AI-Ready Pharma Data Ecosystems: 5 Leading Data Engineering Partners to Watch](https://medium.com/@dipti26810/building-ai-ready-pharma-data-ecosystems-5-leading-data-engineering-partners-to-watch-52718bbe17a9?source=rss------data_science-5)
-- [iPAS AI應用規劃師怎麼考？考題、適合對象與準備方式](https://medium.com/%E6%B1%BA%E7%AD%96%E6%9C%89%E6%95%B8/ipas-ai%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB%E6%80%8E%E9%BA%BC%E8%80%83-%E8%80%83%E9%A1%8C-%E9%81%A9%E5%90%88%E5%B0%8D%E8%B1%A1%E8%88%87%E6%BA%96%E5%82%99%E6%96%B9%E5%BC%8F-bffcf83ab770?source=rss------data_science-5)
-- [PILUX Trading Bot](https://medium.com/@webgaurdprotocol/pilux-trading-bot-cc3aa0090f64?source=rss------data_science-5)
+- [AI-First Training: Data Visualization with Altair &lpar;Part 2&rpar;](https://medium.com/food-for-ai/ai-first-training-data-visualization-with-altair-part-2-c94eccc39670?source=rss------data_science-5)
+- [The Return](https://medium.com/the-inkwell/the-return-b91e92655a8e?source=rss------data_science-5)
+- [Are people getting smarter? 2.5 million IQ tests say it’s the wrong question](https://medium.com/@litvinovevgeniy/are-people-getting-smarter-2-5-million-iq-tests-say-its-the-wrong-question-879ae9419ec8?source=rss------data_science-5)
+- [Polynomial Regression: How Linear Models Learn Nonlinear Relationships](https://medium.com/@its.shoryabisht/polynomial-regression-how-linear-models-learn-nonlinear-relationships-438efcc295cc?source=rss------data_science-5)
+- [Inside an ARC-AGI-3 agent: an LLM that plays unseen games by writing code, on one GPU](https://medium.com/@samsundar989/inside-an-arc-agi-3-agent-an-llm-that-plays-unseen-games-by-writing-code-on-one-gpu-68bc6c007fc8?source=rss------data_science-5)
+- [Telekom Müşteri Kaybını Tahmin Etmek: PostgreSQL ile Makine Öğrenmesini Birleştirdiğim Ders Projesi](https://medium.com/@240404941/telekom-m%C3%BC%C5%9Fteri-kayb%C4%B1n%C4%B1-tahmin-etmek-postgresql-ile-makine-%C3%B6%C4%9Frenmesini-birle%C5%9Ftirdi%C4%9Fim-ders-projesi-66088c34acf6?source=rss------data_science-5)
+- [Virat Kohli Gets 2.5](https://medium.com/@codingguy/virat-kohli-gets-2-5-ab71fc3f82d1?source=rss------data_science-5)
+- [Hiring Markets Move Fast. Use Job Posting Data to See Where Talent Demand Is Going](https://medium.com/@gcwhh88/hiring-markets-move-fast-use-job-posting-data-to-see-where-talent-demand-is-going-4fe228ceb5cb?source=rss------data_science-5)
+- [In 1960, the Average Indian Woman Had 5.9 Children. In 2024, 1.96. I Compared 11 Countries.](https://medium.com/@codingguy/in-1960-the-average-indian-woman-had-5-9-children-in-2024-1-96-i-compared-11-countries-c1b9a0657ede?source=rss------data_science-5)
+- [How Skills Predict Job Pay, Except When it Comes to Licensing](https://medium.com/inst414-data-science-tech/how-skills-predict-job-pay-except-when-it-comes-to-licensing-86364d8b81e6?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
