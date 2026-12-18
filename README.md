@@ -105,16 +105,15 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [AI-First Training: Data Visualization with Altair &lpar;Part 2&rpar;](https://medium.com/food-for-ai/ai-first-training-data-visualization-with-altair-part-2-c94eccc39670?source=rss------data_science-5)
-- [The Return](https://medium.com/the-inkwell/the-return-b91e92655a8e?source=rss------data_science-5)
-- [Are people getting smarter? 2.5 million IQ tests say it’s the wrong question](https://medium.com/@litvinovevgeniy/are-people-getting-smarter-2-5-million-iq-tests-say-its-the-wrong-question-879ae9419ec8?source=rss------data_science-5)
-- [Polynomial Regression: How Linear Models Learn Nonlinear Relationships](https://medium.com/@its.shoryabisht/polynomial-regression-how-linear-models-learn-nonlinear-relationships-438efcc295cc?source=rss------data_science-5)
-- [Inside an ARC-AGI-3 agent: an LLM that plays unseen games by writing code, on one GPU](https://medium.com/@samsundar989/inside-an-arc-agi-3-agent-an-llm-that-plays-unseen-games-by-writing-code-on-one-gpu-68bc6c007fc8?source=rss------data_science-5)
-- [Telekom Müşteri Kaybını Tahmin Etmek: PostgreSQL ile Makine Öğrenmesini Birleştirdiğim Ders Projesi](https://medium.com/@240404941/telekom-m%C3%BC%C5%9Fteri-kayb%C4%B1n%C4%B1-tahmin-etmek-postgresql-ile-makine-%C3%B6%C4%9Frenmesini-birle%C5%9Ftirdi%C4%9Fim-ders-projesi-66088c34acf6?source=rss------data_science-5)
-- [Virat Kohli Gets 2.5](https://medium.com/@codingguy/virat-kohli-gets-2-5-ab71fc3f82d1?source=rss------data_science-5)
-- [Hiring Markets Move Fast. Use Job Posting Data to See Where Talent Demand Is Going](https://medium.com/@gcwhh88/hiring-markets-move-fast-use-job-posting-data-to-see-where-talent-demand-is-going-4fe228ceb5cb?source=rss------data_science-5)
-- [In 1960, the Average Indian Woman Had 5.9 Children. In 2024, 1.96. I Compared 11 Countries.](https://medium.com/@codingguy/in-1960-the-average-indian-woman-had-5-9-children-in-2024-1-96-i-compared-11-countries-c1b9a0657ede?source=rss------data_science-5)
-- [How Skills Predict Job Pay, Except When it Comes to Licensing](https://medium.com/inst414-data-science-tech/how-skills-predict-job-pay-except-when-it-comes-to-licensing-86364d8b81e6?source=rss------data_science-5)
+- [FEARLESS](https://medium.com/@ezehe121/fearless-fea351eb4478?source=rss------data_science-5)
+- [Check that a scoring service didn’t edit its past scores](https://medium.com/coil-trade/check-that-a-scoring-service-didnt-edit-its-past-scores-8793d5f849ad?source=rss------data_science-5)
+- [You Can Be the Best-Skilled Candidate in the Room and Still Lose the Job. Stage Fear Is Fixable.](https://medium.com/@anjali.shah44350/you-can-be-the-best-skilled-candidate-in-the-room-and-still-lose-the-job-stage-fear-is-fixable-2c363d840e84?source=rss------data_science-5)
+- [The Founder’s Vision Behind CS-NRRM™: A Map of Time for Humans and AI](https://medium.com/@shinhuni0624/the-founders-vision-behind-cs-nrrm-a-map-of-time-for-humans-and-ai-b67cdc71c1cb?source=rss------data_science-5)
+- [Building a 144-Player Golf Tee Sheet Without Ruining Everyone’s Saturday](https://medium.com/data-science-collective/building-a-144-player-golf-tee-sheet-without-ruining-everyones-saturday-67f94d42870a?source=rss------data_science-5)
+- [How many seats should you save for someone’s first AI coding session?](https://medium.com/@minghuihuang97/how-many-seats-should-you-save-for-someones-first-ai-coding-session-d62130cf39de?source=rss------data_science-5)
+- [Beyond 60/40: How I Backtested My Way to a 3-ETF Portfolio That Beat 100% Stocks With Less Risk](https://catsg.medium.com/beyond-60-40-how-i-backtested-my-way-to-a-3-etf-portfolio-that-beat-100-stocks-with-less-risk-074041d7db2a?source=rss------data_science-5)
+- [Prompt engineering for everyday users: 10 things I learned](https://medium.com/@nivedita.home/prompt-engineering-for-everyday-users-10-things-i-learned-46fd0617e8df?source=rss------data_science-5)
+- [I Tried Scrapy and Changed the Way I Think About Web Scraping](https://python.plainenglish.io/i-tried-scrapy-and-changed-the-way-i-think-about-web-scraping-d34599730c0e?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
