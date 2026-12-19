@@ -105,15 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [FEARLESS](https://medium.com/@ezehe121/fearless-fea351eb4478?source=rss------data_science-5)
-- [Check that a scoring service didn’t edit its past scores](https://medium.com/coil-trade/check-that-a-scoring-service-didnt-edit-its-past-scores-8793d5f849ad?source=rss------data_science-5)
-- [You Can Be the Best-Skilled Candidate in the Room and Still Lose the Job. Stage Fear Is Fixable.](https://medium.com/@anjali.shah44350/you-can-be-the-best-skilled-candidate-in-the-room-and-still-lose-the-job-stage-fear-is-fixable-2c363d840e84?source=rss------data_science-5)
-- [The Founder’s Vision Behind CS-NRRM™: A Map of Time for Humans and AI](https://medium.com/@shinhuni0624/the-founders-vision-behind-cs-nrrm-a-map-of-time-for-humans-and-ai-b67cdc71c1cb?source=rss------data_science-5)
-- [Building a 144-Player Golf Tee Sheet Without Ruining Everyone’s Saturday](https://medium.com/data-science-collective/building-a-144-player-golf-tee-sheet-without-ruining-everyones-saturday-67f94d42870a?source=rss------data_science-5)
-- [How many seats should you save for someone’s first AI coding session?](https://medium.com/@minghuihuang97/how-many-seats-should-you-save-for-someones-first-ai-coding-session-d62130cf39de?source=rss------data_science-5)
-- [Beyond 60/40: How I Backtested My Way to a 3-ETF Portfolio That Beat 100% Stocks With Less Risk](https://catsg.medium.com/beyond-60-40-how-i-backtested-my-way-to-a-3-etf-portfolio-that-beat-100-stocks-with-less-risk-074041d7db2a?source=rss------data_science-5)
-- [Prompt engineering for everyday users: 10 things I learned](https://medium.com/@nivedita.home/prompt-engineering-for-everyday-users-10-things-i-learned-46fd0617e8df?source=rss------data_science-5)
-- [I Tried Scrapy and Changed the Way I Think About Web Scraping](https://python.plainenglish.io/i-tried-scrapy-and-changed-the-way-i-think-about-web-scraping-d34599730c0e?source=rss------data_science-5)
+- [Your LLM Judge Is Biased. So Is Your LLM Jury.](https://medium.com/food-for-ai/your-llm-judge-is-biased-so-is-your-llm-jury-d5c0477fff84?source=rss------data_science-5)
+- [Reviewing Jarvis: Winners, Goals and Yesterday&#39;s Errors](https://medium.com/@nhipbong/reviewing-jarvis-winners-goals-and-yesterdays-errors-781d835b1062?source=rss------data_science-5)
+- [CHELSEA 3-0 BARCELONA: A NIGHT OF FOOTBALLING REALITY CHECK](https://medium.com/@davidlawal_37261/chelsea-3-0-barcelona-a-night-of-footballing-reality-check-50675b3c7c57?source=rss------data_science-5)
+- [Sixty seconds to judge a memecoin: the model, and the machinery that keeps it honest](https://medium.com/@samsundar989/sixty-seconds-to-judge-a-memecoin-the-model-and-the-machinery-that-keeps-it-honest-df50a0b5d4e3?source=rss------data_science-5)
+- [Topological Emergent Spin Model](https://medium.com/@prasanthrs1976/topological-emergent-spin-model-cefb8b2a4a4f?source=rss------data_science-5)
+- [Hello, I’m Haechul. I Evaluate AI Agents for a Living.](https://medium.com/@jeonhaechul/hello-im-haechul-i-evaluate-ai-agents-for-a-living-d642ec93cc76?source=rss------data_science-5)
+- [Recommendation Systems: Past and Future after Foundation Models — Part 1](https://medium.com/data-science-collective/recommendation-systems-past-and-future-after-foundation-models-part-1-b036aee7675f?source=rss------data_science-5)
+- [How to Edit a Python HTML Report Visually Without Coding](https://medium.com/@htmldrag/how-to-edit-a-python-html-report-visually-without-coding-2d2bf35441bc?source=rss------data_science-5)
+- [Multi-Head Latent Attention: Compressing the KV Cache Without Giving Up Quality](https://medium.com/@izzetcansorna/multi-head-latent-attention-compressing-the-kv-cache-without-giving-up-quality-6b66d7cbee4a?source=rss------data_science-5)
+- [Standing on Other People’s Shoulders: Libraries, Frameworks and Packages](https://medium.com/@hdgorasiya/standing-on-other-peoples-shoulders-libraries-frameworks-and-packages-1f7b6e88e8d3?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
