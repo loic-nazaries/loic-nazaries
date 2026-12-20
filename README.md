@@ -105,16 +105,15 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Your LLM Judge Is Biased. So Is Your LLM Jury.](https://medium.com/food-for-ai/your-llm-judge-is-biased-so-is-your-llm-jury-d5c0477fff84?source=rss------data_science-5)
-- [Reviewing Jarvis: Winners, Goals and Yesterday&#39;s Errors](https://medium.com/@nhipbong/reviewing-jarvis-winners-goals-and-yesterdays-errors-781d835b1062?source=rss------data_science-5)
-- [CHELSEA 3-0 BARCELONA: A NIGHT OF FOOTBALLING REALITY CHECK](https://medium.com/@davidlawal_37261/chelsea-3-0-barcelona-a-night-of-footballing-reality-check-50675b3c7c57?source=rss------data_science-5)
-- [Sixty seconds to judge a memecoin: the model, and the machinery that keeps it honest](https://medium.com/@samsundar989/sixty-seconds-to-judge-a-memecoin-the-model-and-the-machinery-that-keeps-it-honest-df50a0b5d4e3?source=rss------data_science-5)
-- [Topological Emergent Spin Model](https://medium.com/@prasanthrs1976/topological-emergent-spin-model-cefb8b2a4a4f?source=rss------data_science-5)
-- [Hello, I’m Haechul. I Evaluate AI Agents for a Living.](https://medium.com/@jeonhaechul/hello-im-haechul-i-evaluate-ai-agents-for-a-living-d642ec93cc76?source=rss------data_science-5)
-- [Recommendation Systems: Past and Future after Foundation Models — Part 1](https://medium.com/data-science-collective/recommendation-systems-past-and-future-after-foundation-models-part-1-b036aee7675f?source=rss------data_science-5)
-- [How to Edit a Python HTML Report Visually Without Coding](https://medium.com/@htmldrag/how-to-edit-a-python-html-report-visually-without-coding-2d2bf35441bc?source=rss------data_science-5)
-- [Multi-Head Latent Attention: Compressing the KV Cache Without Giving Up Quality](https://medium.com/@izzetcansorna/multi-head-latent-attention-compressing-the-kv-cache-without-giving-up-quality-6b66d7cbee4a?source=rss------data_science-5)
-- [Standing on Other People’s Shoulders: Libraries, Frameworks and Packages](https://medium.com/@hdgorasiya/standing-on-other-peoples-shoulders-libraries-frameworks-and-packages-1f7b6e88e8d3?source=rss------data_science-5)
+- [What Is Supervised Learning in AI and Machine Learning?](https://everytopictales.medium.com/what-is-supervised-learning-in-ai-and-machine-learning-5bf517c4e04e?source=rss------data_science-5)
+- [Chapter 95: Two Currencies](https://medium.com/@sukiunderwood1/chapter-95-two-currencies-688cbd8e4dd8?source=rss------data_science-5)
+- [The Line between Analytics and IT](https://eric-sandosham.medium.com/the-line-between-analytics-and-it-7a3364e8a2ad?source=rss------data_science-5)
+- [9 Python Tools for Managing Projects and Dependencies](https://blog.stackademic.com/9-python-tools-for-managing-projects-and-dependencies-857ea93da8ed?source=rss------data_science-5)
+- [833 Followers per Konten: Hitungan di Balik Target 1 Juta Instagram Muhammadiyah](https://medium.com/@merizkahardiani/833-followers-per-konten-hitungan-di-balik-target-1-juta-instagram-muhammadiyah-ffadade728b0?source=rss------data_science-5)
+- [Uranus, Neptune and Pluto in Vedic astrology: why your kundli leaves them out](https://medium.com/@haanjiai/uranus-neptune-and-pluto-in-vedic-astrology-why-your-kundli-leaves-them-out-3969284f3a9e?source=rss------data_science-5)
+- [How Modern Computer Vision Actually Works: CNNs, ViTs, Specializations, and Multi-Stage Pipelines](https://medium.com/@partin3/how-modern-computer-vision-actually-works-cnns-vits-specializations-and-multi-stage-pipelines-291185ebacc0?source=rss------data_science-5)
+- [8 Python Libraries for Notebooks, Reports and Charts That Real Data Teams Need &lpar;Each With a Catch&rpar;](https://python.plainenglish.io/8-python-libraries-for-notebooks-reports-and-charts-that-real-data-teams-need-each-with-a-catch-bea32d02b04a?source=rss------data_science-5)
+- [Do You Need a “System One” Decision Model, or Just 16 Labels and a Calibrated Probe?](https://pub.towardsai.net/do-you-need-a-system-one-decision-model-or-just-16-labels-and-a-calibrated-probe-e86de8f1529e?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
