@@ -105,15 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [What Is Supervised Learning in AI and Machine Learning?](https://everytopictales.medium.com/what-is-supervised-learning-in-ai-and-machine-learning-5bf517c4e04e?source=rss------data_science-5)
-- [Chapter 95: Two Currencies](https://medium.com/@sukiunderwood1/chapter-95-two-currencies-688cbd8e4dd8?source=rss------data_science-5)
-- [The Line between Analytics and IT](https://eric-sandosham.medium.com/the-line-between-analytics-and-it-7a3364e8a2ad?source=rss------data_science-5)
-- [9 Python Tools for Managing Projects and Dependencies](https://blog.stackademic.com/9-python-tools-for-managing-projects-and-dependencies-857ea93da8ed?source=rss------data_science-5)
-- [833 Followers per Konten: Hitungan di Balik Target 1 Juta Instagram Muhammadiyah](https://medium.com/@merizkahardiani/833-followers-per-konten-hitungan-di-balik-target-1-juta-instagram-muhammadiyah-ffadade728b0?source=rss------data_science-5)
-- [Uranus, Neptune and Pluto in Vedic astrology: why your kundli leaves them out](https://medium.com/@haanjiai/uranus-neptune-and-pluto-in-vedic-astrology-why-your-kundli-leaves-them-out-3969284f3a9e?source=rss------data_science-5)
-- [How Modern Computer Vision Actually Works: CNNs, ViTs, Specializations, and Multi-Stage Pipelines](https://medium.com/@partin3/how-modern-computer-vision-actually-works-cnns-vits-specializations-and-multi-stage-pipelines-291185ebacc0?source=rss------data_science-5)
-- [8 Python Libraries for Notebooks, Reports and Charts That Real Data Teams Need &lpar;Each With a Catch&rpar;](https://python.plainenglish.io/8-python-libraries-for-notebooks-reports-and-charts-that-real-data-teams-need-each-with-a-catch-bea32d02b04a?source=rss------data_science-5)
-- [Do You Need a “System One” Decision Model, or Just 16 Labels and a Calibrated Probe?](https://pub.towardsai.net/do-you-need-a-system-one-decision-model-or-just-16-labels-and-a-calibrated-probe-e86de8f1529e?source=rss------data_science-5)
+- [What Makes Certification Data Science Valuable in a Competitive Job Market?-IABAC](https://medium.com/@shanitha.va/what-makes-certification-data-science-valuable-in-a-competitive-job-market-iabac-1a1cacbf542d?source=rss------data_science-5)
+- [Beyond Model Accuracy — Thinking Like a Data Scientist](https://medium.com/@srsv.tanushree568/beyond-model-accuracy-thinking-like-a-data-scientist-d4762d0216d9?source=rss------data_science-5)
+- [Auditing Jarvis Against Yesterday&#39;s Football Results](https://medium.com/@nhipbong/auditing-jarvis-against-yesterdays-football-results-6227e1b0482d?source=rss------data_science-5)
+- [Difference-in-Differences Tutorial: Causal Inference for Dummies](https://medium.com/@fernandao.lacerda.dantas/difference-in-differences-tutorial-causal-inference-for-dummies-94f5cd3bb761?source=rss------data_science-5)
+- [Securing AI Agents in Production :6/8 [Data Leakage and Exfiltration]](https://medium.com/models-to-systems/securing-ai-agents-in-production-6-8-data-leakage-and-exfiltration-ff36a07c38e0?source=rss------data_science-5)
+- [Ecuador’s Average Sales Rose. Every Firm-Size Group Went the Other Way.](https://jordanvillon.medium.com/ecuadors-average-sales-rose-every-firm-size-group-went-the-other-way-10a740b459a0?source=rss------data_science-5)
+- [The Internet Is Full of Data: Here’s How I Learned to Collect It](https://medium.com/@blessyogbon/the-internet-is-full-of-data-heres-how-i-learned-to-collect-it-f38e946d7217?source=rss------data_science-5)
+- [Normalized 3NF Tables Made Enterprise Analytics Queries 12x Slower](https://medium.com/@Rohan_Dutt/normalized-3nf-tables-made-enterprise-analytics-queries-12x-slower-47a16f5e63f7?source=rss------data_science-5)
+- [Simple B-Tree Indexes Outperformed Complex Partition Schemes at 50M Rows](https://medium.com/@Rohan_Dutt/simple-b-tree-indexes-outperformed-complex-partition-schemes-at-50m-rows-f1a6d86ac794?source=rss------data_science-5)
+- [Evals Are the New Unit Tests: Building an Evaluation Harness for LLM Apps from Scratch](https://maddymaster.medium.com/evals-are-the-new-unit-tests-building-an-evaluation-harness-for-llm-apps-from-scratch-448cbb19f374?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
