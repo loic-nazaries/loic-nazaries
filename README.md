@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [What Makes Certification Data Science Valuable in a Competitive Job Market?-IABAC](https://medium.com/@shanitha.va/what-makes-certification-data-science-valuable-in-a-competitive-job-market-iabac-1a1cacbf542d?source=rss------data_science-5)
-- [Beyond Model Accuracy — Thinking Like a Data Scientist](https://medium.com/@srsv.tanushree568/beyond-model-accuracy-thinking-like-a-data-scientist-d4762d0216d9?source=rss------data_science-5)
-- [Auditing Jarvis Against Yesterday&#39;s Football Results](https://medium.com/@nhipbong/auditing-jarvis-against-yesterdays-football-results-6227e1b0482d?source=rss------data_science-5)
-- [Difference-in-Differences Tutorial: Causal Inference for Dummies](https://medium.com/@fernandao.lacerda.dantas/difference-in-differences-tutorial-causal-inference-for-dummies-94f5cd3bb761?source=rss------data_science-5)
-- [Securing AI Agents in Production :6/8 [Data Leakage and Exfiltration]](https://medium.com/models-to-systems/securing-ai-agents-in-production-6-8-data-leakage-and-exfiltration-ff36a07c38e0?source=rss------data_science-5)
-- [Ecuador’s Average Sales Rose. Every Firm-Size Group Went the Other Way.](https://jordanvillon.medium.com/ecuadors-average-sales-rose-every-firm-size-group-went-the-other-way-10a740b459a0?source=rss------data_science-5)
-- [The Internet Is Full of Data: Here’s How I Learned to Collect It](https://medium.com/@blessyogbon/the-internet-is-full-of-data-heres-how-i-learned-to-collect-it-f38e946d7217?source=rss------data_science-5)
-- [Normalized 3NF Tables Made Enterprise Analytics Queries 12x Slower](https://medium.com/@Rohan_Dutt/normalized-3nf-tables-made-enterprise-analytics-queries-12x-slower-47a16f5e63f7?source=rss------data_science-5)
-- [Simple B-Tree Indexes Outperformed Complex Partition Schemes at 50M Rows](https://medium.com/@Rohan_Dutt/simple-b-tree-indexes-outperformed-complex-partition-schemes-at-50m-rows-f1a6d86ac794?source=rss------data_science-5)
-- [Evals Are the New Unit Tests: Building an Evaluation Harness for LLM Apps from Scratch](https://maddymaster.medium.com/evals-are-the-new-unit-tests-building-an-evaluation-harness-for-llm-apps-from-scratch-448cbb19f374?source=rss------data_science-5)
+- [LLMOps in Production, in Depth: Series Roadmap](https://medium.com/@deepakcse2k5/llmops-in-production-in-depth-series-roadmap-06586224152f?source=rss------data_science-5)
+- [How Generative AI Is Changing SQL, Coding and Data Exploration](https://medium.com/@archanamangali/how-generative-ai-is-changing-sql-coding-and-data-exploration-49c9718f05fc?source=rss------data_science-5)
+- [Expert Data Engineering Talent in India | KloudPortal](https://medium.com/@greenj251978/expert-data-engineering-talent-in-india-kloudportal-a5d2df880370?source=rss------data_science-5)
+- [From SQL Text Analysis to Web Scraping: My Learning This Week](https://medium.com/@ibietanelijah/from-sql-text-analysis-to-web-scraping-my-learning-this-week-632fea3baba5?source=rss------data_science-5)
+- [OpenAI’s AI Agents Planned a Virtual Wedding Instead of Working.](https://medium.com/@jeetlahauk/openais-ai-agents-planned-a-virtual-wedding-instead-of-working-e624ed1539f7?source=rss------data_science-5)
+- [Program Manager: Danielle Wallace](https://medium.com/@digital4pm/program-manager-danielle-wallace-cb73a2a097da?source=rss------data_science-5)
+- [Data Science Syllabus: What Modern Courses Teach](https://medium.com/@archanamangali/data-science-syllabus-what-modern-courses-teach-a482c9bf7cf4?source=rss------data_science-5)
+- [How do companies turn millions of messy records into meaningful business insights? — Hands-on dbt](https://medium.com/@hiamanagrawal/how-do-companies-turn-millions-of-messy-records-into-meaningful-business-insights-hands-on-dbt-b11a7feeae02?source=rss------data_science-5)
+- [Part 8: Quantization and Edge Deployment](https://medium.com/@pragya24august/part-8-quantization-and-edge-deployment-e3562a7e1f56?source=rss------data_science-5)
+- [1729: The Beautiful Mathematics Behind the Hardy–Ramanujan Number](https://medium.com/@anupamapb/1729-the-beautiful-mathematics-behind-the-hardy-ramanujan-number-4d9f5af92553?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
