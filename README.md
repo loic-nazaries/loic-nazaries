@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [LLMOps in Production, in Depth: Series Roadmap](https://medium.com/@deepakcse2k5/llmops-in-production-in-depth-series-roadmap-06586224152f?source=rss------data_science-5)
-- [How Generative AI Is Changing SQL, Coding and Data Exploration](https://medium.com/@archanamangali/how-generative-ai-is-changing-sql-coding-and-data-exploration-49c9718f05fc?source=rss------data_science-5)
-- [Expert Data Engineering Talent in India | KloudPortal](https://medium.com/@greenj251978/expert-data-engineering-talent-in-india-kloudportal-a5d2df880370?source=rss------data_science-5)
-- [From SQL Text Analysis to Web Scraping: My Learning This Week](https://medium.com/@ibietanelijah/from-sql-text-analysis-to-web-scraping-my-learning-this-week-632fea3baba5?source=rss------data_science-5)
-- [OpenAI’s AI Agents Planned a Virtual Wedding Instead of Working.](https://medium.com/@jeetlahauk/openais-ai-agents-planned-a-virtual-wedding-instead-of-working-e624ed1539f7?source=rss------data_science-5)
-- [Program Manager: Danielle Wallace](https://medium.com/@digital4pm/program-manager-danielle-wallace-cb73a2a097da?source=rss------data_science-5)
-- [Data Science Syllabus: What Modern Courses Teach](https://medium.com/@archanamangali/data-science-syllabus-what-modern-courses-teach-a482c9bf7cf4?source=rss------data_science-5)
-- [How do companies turn millions of messy records into meaningful business insights? — Hands-on dbt](https://medium.com/@hiamanagrawal/how-do-companies-turn-millions-of-messy-records-into-meaningful-business-insights-hands-on-dbt-b11a7feeae02?source=rss------data_science-5)
-- [Part 8: Quantization and Edge Deployment](https://medium.com/@pragya24august/part-8-quantization-and-edge-deployment-e3562a7e1f56?source=rss------data_science-5)
-- [1729: The Beautiful Mathematics Behind the Hardy–Ramanujan Number](https://medium.com/@anupamapb/1729-the-beautiful-mathematics-behind-the-hardy-ramanujan-number-4d9f5af92553?source=rss------data_science-5)
+- [AI made your company slower &lpar;and the data proves it&rpar;](https://lavinialencar.medium.com/ai-made-your-company-slower-and-the-data-proves-it-a0d4c3b20be1?source=rss------data_science-5)
+- [How Instagram Data Analysts Benchmark Competitors Without Meta OAuth &lpar;Python + Remote MCP&rpar;](https://medium.com/@ashtekarmukesh/how-instagram-data-analysts-benchmark-competitors-without-meta-oauth-python-remote-mcp-a25e8ad92c4b?source=rss------data_science-5)
+- [8 Python Libraries I Wish I Had Discovered Before Writing Thousands of Lines of Code](https://python.plainenglish.io/8-python-libraries-i-wish-i-had-discovered-before-writing-thousands-of-lines-of-code-8ae70be3443e?source=rss------data_science-5)
+- [Data-Driven Decision Making for Modern Business](https://medium.com/@trackpi/data-driven-decision-making-for-modern-business-2f9a73e692b6?source=rss------data_science-5)
+- [美元漲到多少，台股開始危險？](https://medium.com/finmind/%E7%BE%8E%E5%85%83%E6%BC%B2%E5%88%B0%E5%A4%9A%E5%B0%91-%E5%8F%B0%E8%82%A1%E9%96%8B%E5%A7%8B%E5%8D%B1%E9%9A%AA-f656f31b8169?source=rss------data_science-5)
+- [蜜蜂会 12月23日：医院质控从病案首页切到电子病历，为什么报表差了 11 个百分点？](https://medium.com/@lhua0420/%E8%9C%9C%E8%9C%82%E4%BC%9A-12%E6%9C%8823%E6%97%A5-%E5%8C%BB%E9%99%A2%E8%B4%A8%E6%8E%A7%E4%BB%8E%E7%97%85%E6%A1%88%E9%A6%96%E9%A1%B5%E5%88%87%E5%88%B0%E7%94%B5%E5%AD%90%E7%97%85%E5%8E%86-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%8A%A5%E8%A1%A8%E5%B7%AE%E4%BA%86-11-%E4%B8%AA%E7%99%BE%E5%88%86%E7%82%B9-bcb03ec05fba?source=rss------data_science-5)
+- [Correlation Is Fooling You Again](https://medium.com/@ikrahan12/correlation-is-fooling-you-again-99de73ea73e0?source=rss------data_science-5)
+- [How I Automated a 3-Hour Weekly Excel Report Using Power Query &lpar;No Coding Needed&rpar;.](https://digitalbykewat.medium.com/how-i-automated-a-3-hour-weekly-excel-report-using-power-query-no-coding-needed-ceb67089d7a2?source=rss------data_science-5)
+- [Replacing 20 Slow REGEX SQL Filters With Pre-Indexed Lookup Columns](https://medium.com/@Rohan_Dutt/replacing-20-slow-regex-sql-filters-with-pre-indexed-lookup-columns-d238f7fb3ba1?source=rss------data_science-5)
+- [The Next Bank Robbery Might Be Committed by an AI Agent](https://medium.datadriveninvestor.com/the-next-bank-robbery-might-be-committed-by-an-ai-agent-6d7db9d28db5?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
