@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [AI made your company slower &lpar;and the data proves it&rpar;](https://lavinialencar.medium.com/ai-made-your-company-slower-and-the-data-proves-it-a0d4c3b20be1?source=rss------data_science-5)
-- [How Instagram Data Analysts Benchmark Competitors Without Meta OAuth &lpar;Python + Remote MCP&rpar;](https://medium.com/@ashtekarmukesh/how-instagram-data-analysts-benchmark-competitors-without-meta-oauth-python-remote-mcp-a25e8ad92c4b?source=rss------data_science-5)
-- [8 Python Libraries I Wish I Had Discovered Before Writing Thousands of Lines of Code](https://python.plainenglish.io/8-python-libraries-i-wish-i-had-discovered-before-writing-thousands-of-lines-of-code-8ae70be3443e?source=rss------data_science-5)
-- [Data-Driven Decision Making for Modern Business](https://medium.com/@trackpi/data-driven-decision-making-for-modern-business-2f9a73e692b6?source=rss------data_science-5)
-- [美元漲到多少，台股開始危險？](https://medium.com/finmind/%E7%BE%8E%E5%85%83%E6%BC%B2%E5%88%B0%E5%A4%9A%E5%B0%91-%E5%8F%B0%E8%82%A1%E9%96%8B%E5%A7%8B%E5%8D%B1%E9%9A%AA-f656f31b8169?source=rss------data_science-5)
-- [蜜蜂会 12月23日：医院质控从病案首页切到电子病历，为什么报表差了 11 个百分点？](https://medium.com/@lhua0420/%E8%9C%9C%E8%9C%82%E4%BC%9A-12%E6%9C%8823%E6%97%A5-%E5%8C%BB%E9%99%A2%E8%B4%A8%E6%8E%A7%E4%BB%8E%E7%97%85%E6%A1%88%E9%A6%96%E9%A1%B5%E5%88%87%E5%88%B0%E7%94%B5%E5%AD%90%E7%97%85%E5%8E%86-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%8A%A5%E8%A1%A8%E5%B7%AE%E4%BA%86-11-%E4%B8%AA%E7%99%BE%E5%88%86%E7%82%B9-bcb03ec05fba?source=rss------data_science-5)
-- [Correlation Is Fooling You Again](https://medium.com/@ikrahan12/correlation-is-fooling-you-again-99de73ea73e0?source=rss------data_science-5)
-- [How I Automated a 3-Hour Weekly Excel Report Using Power Query &lpar;No Coding Needed&rpar;.](https://digitalbykewat.medium.com/how-i-automated-a-3-hour-weekly-excel-report-using-power-query-no-coding-needed-ceb67089d7a2?source=rss------data_science-5)
-- [Replacing 20 Slow REGEX SQL Filters With Pre-Indexed Lookup Columns](https://medium.com/@Rohan_Dutt/replacing-20-slow-regex-sql-filters-with-pre-indexed-lookup-columns-d238f7fb3ba1?source=rss------data_science-5)
-- [The Next Bank Robbery Might Be Committed by an AI Agent](https://medium.datadriveninvestor.com/the-next-bank-robbery-might-be-committed-by-an-ai-agent-6d7db9d28db5?source=rss------data_science-5)
+- [Papers Explained 654: MedGemma](https://ritvik19.medium.com/papers-explained-654-medgemma-bd8db17c3de7?source=rss------data_science-5)
+- [Security in the Agentic Web: Protecting Wallets and Execution in an Automated World](https://novaclubai.medium.com/security-in-the-agentic-web-protecting-wallets-and-execution-in-an-automated-world-bcc5be2f57ff?source=rss------data_science-5)
+- [Is Taxonomy Dead?](https://forrestlyman.medium.com/is-taxonomy-dead-002ad273186f?source=rss------data_science-5)
+- [Imagine storing a password, API key, or confidential message after converting it into a Base64…](https://devutilitykits.medium.com/imagine-storing-a-password-api-key-or-confidential-message-after-converting-it-into-a-base64-23143a2d03cb?source=rss------data_science-5)
+- [How Does a Machine Learning Model Learn to Classify?](https://medium.com/@its.shoryabisht/how-does-a-machine-learning-model-learn-to-classify-c04a5a77289c?source=rss------data_science-5)
+- [Africa’s AI Revolution Has a Data Problem: Why Businesses Must Get the Basics Right First](https://medium.com/@niyigenae46/africas-ai-revolution-has-a-data-problem-why-businesses-must-get-the-basics-right-first-e154838ec3a5?source=rss------data_science-5)
+- [RAG takes too long. Solution?](https://medium.com/@abdullahahmad.k111/rag-takes-too-long-solution-c3ccf771a1c6?source=rss------data_science-5)
+- [Find and delete duplicates](https://medium.com/@abhibhaiofficial/find-and-delete-duplicates-c017368a56ad?source=rss------data_science-5)
+- [Claude Gave Scientists Homework &lpar;and $100 Million&rpar;](https://medium.com/food-for-ai/claude-gave-scientists-homework-and-100-million-115ab37aa0d4?source=rss------data_science-5)
+- [CSV Type Inference Silently Changed Data in Every Python Reader I Tested](https://medium.com/@nazmul_hasan/csv-type-inference-silently-changed-data-in-every-python-reader-i-tested-dcc3cf0f3695?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
