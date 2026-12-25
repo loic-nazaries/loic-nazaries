@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Papers Explained 654: MedGemma](https://ritvik19.medium.com/papers-explained-654-medgemma-bd8db17c3de7?source=rss------data_science-5)
-- [Security in the Agentic Web: Protecting Wallets and Execution in an Automated World](https://novaclubai.medium.com/security-in-the-agentic-web-protecting-wallets-and-execution-in-an-automated-world-bcc5be2f57ff?source=rss------data_science-5)
-- [Is Taxonomy Dead?](https://forrestlyman.medium.com/is-taxonomy-dead-002ad273186f?source=rss------data_science-5)
-- [Imagine storing a password, API key, or confidential message after converting it into a Base64…](https://devutilitykits.medium.com/imagine-storing-a-password-api-key-or-confidential-message-after-converting-it-into-a-base64-23143a2d03cb?source=rss------data_science-5)
-- [How Does a Machine Learning Model Learn to Classify?](https://medium.com/@its.shoryabisht/how-does-a-machine-learning-model-learn-to-classify-c04a5a77289c?source=rss------data_science-5)
-- [Africa’s AI Revolution Has a Data Problem: Why Businesses Must Get the Basics Right First](https://medium.com/@niyigenae46/africas-ai-revolution-has-a-data-problem-why-businesses-must-get-the-basics-right-first-e154838ec3a5?source=rss------data_science-5)
-- [RAG takes too long. Solution?](https://medium.com/@abdullahahmad.k111/rag-takes-too-long-solution-c3ccf771a1c6?source=rss------data_science-5)
-- [Find and delete duplicates](https://medium.com/@abhibhaiofficial/find-and-delete-duplicates-c017368a56ad?source=rss------data_science-5)
-- [Claude Gave Scientists Homework &lpar;and $100 Million&rpar;](https://medium.com/food-for-ai/claude-gave-scientists-homework-and-100-million-115ab37aa0d4?source=rss------data_science-5)
-- [CSV Type Inference Silently Changed Data in Every Python Reader I Tested](https://medium.com/@nazmul_hasan/csv-type-inference-silently-changed-data-in-every-python-reader-i-tested-dcc3cf0f3695?source=rss------data_science-5)
+- [Unusual Structures in Rubin Observatory Imagery: What Entered the Frame?](https://dmitryryzhikh.medium.com/unusual-structures-in-rubin-observatory-imagery-what-entered-the-frame-2bc3ec39fb06?source=rss------data_science-5)
+- [Medallion Architecture: A Tip-Top Obsession](https://cloudwithazeem.medium.com/medallion-architecture-a-tip-top-obsession-6825383543a0?source=rss------data_science-5)
+- [What Is BigQuery? A Complete Guide for Data Engineers](https://medium.com/@vaarahicloudtechnologies/what-is-bigquery-a-complete-guide-for-data-engineers-a904d6a3b26e?source=rss------data_science-5)
+- [Regular Expressions in Python: A Practical Guide to Finding and Extracting Text](https://medium.com/@akshadapal2020/regular-expressions-in-python-a-practical-guide-to-finding-and-extracting-text-13eeda960bd3?source=rss------data_science-5)
+- [Prompt Engineering for Data Analysts](https://abhiks1999.medium.com/prompt-engineering-for-data-analysts-8a4d0893cc99?source=rss------data_science-5)
+- [Top 30 Agentic AI Orchestration and Enterprise Agent Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-agentic-ai-orchestration-and-enterprise-agent-architecture-interview-questions-and-answers-27df14e77a84?source=rss------data_science-5)
+- [Power BI for Beginners: Build Your First Interactive Dashboard](https://medium.com/@successco.blog/power-bi-for-beginners-build-your-first-interactive-dashboard-deb911b4d85a?source=rss------data_science-5)
+- [Why single-run AI visibility scores mislead marketing teams](https://medium.com/@kumawataadarsh1/why-single-run-ai-visibility-scores-mislead-marketing-teams-c3067e44fa06?source=rss------data_science-5)
+- [Not every AI incident is a cyberattack](https://medium.com/@subramaniam.sankaran/not-every-ai-incident-is-a-cyberattack-2ca649f4be88?source=rss------data_science-5)
+- [Top 30 Enterprise AI Context Engineering and Semantic Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-enterprise-ai-context-engineering-and-semantic-architecture-interview-questions-and-answers-3231212cc0f5?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
