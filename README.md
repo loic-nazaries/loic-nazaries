@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Unusual Structures in Rubin Observatory Imagery: What Entered the Frame?](https://dmitryryzhikh.medium.com/unusual-structures-in-rubin-observatory-imagery-what-entered-the-frame-2bc3ec39fb06?source=rss------data_science-5)
-- [Medallion Architecture: A Tip-Top Obsession](https://cloudwithazeem.medium.com/medallion-architecture-a-tip-top-obsession-6825383543a0?source=rss------data_science-5)
-- [What Is BigQuery? A Complete Guide for Data Engineers](https://medium.com/@vaarahicloudtechnologies/what-is-bigquery-a-complete-guide-for-data-engineers-a904d6a3b26e?source=rss------data_science-5)
-- [Regular Expressions in Python: A Practical Guide to Finding and Extracting Text](https://medium.com/@akshadapal2020/regular-expressions-in-python-a-practical-guide-to-finding-and-extracting-text-13eeda960bd3?source=rss------data_science-5)
-- [Prompt Engineering for Data Analysts](https://abhiks1999.medium.com/prompt-engineering-for-data-analysts-8a4d0893cc99?source=rss------data_science-5)
-- [Top 30 Agentic AI Orchestration and Enterprise Agent Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-agentic-ai-orchestration-and-enterprise-agent-architecture-interview-questions-and-answers-27df14e77a84?source=rss------data_science-5)
-- [Power BI for Beginners: Build Your First Interactive Dashboard](https://medium.com/@successco.blog/power-bi-for-beginners-build-your-first-interactive-dashboard-deb911b4d85a?source=rss------data_science-5)
-- [Why single-run AI visibility scores mislead marketing teams](https://medium.com/@kumawataadarsh1/why-single-run-ai-visibility-scores-mislead-marketing-teams-c3067e44fa06?source=rss------data_science-5)
-- [Not every AI incident is a cyberattack](https://medium.com/@subramaniam.sankaran/not-every-ai-incident-is-a-cyberattack-2ca649f4be88?source=rss------data_science-5)
-- [Top 30 Enterprise AI Context Engineering and Semantic Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-enterprise-ai-context-engineering-and-semantic-architecture-interview-questions-and-answers-3231212cc0f5?source=rss------data_science-5)
+- [Data Science Debt Is Real, and Nobody Budgets for It](https://medium.com/@dsnehash/data-science-debt-is-real-and-nobody-budgets-for-it-236f279a82c8?source=rss------data_science-5)
+- [Using the Night Sky to Fact-Check an AI Reading Ancient Babylonian Records](https://medium.com/@maurizio_93634/using-the-night-sky-to-fact-check-an-ai-reading-ancient-babylonian-records-21996350b10b?source=rss------data_science-5)
+- [The Unitary Revolution: How Quantum Mathematics Buried Linear Dogmas, Dark Matter, and Copenhagen…](https://dmitryryzhikh.medium.com/the-unitary-revolution-how-quantum-mathematics-buried-linear-dogmas-dark-matter-and-copenhagen-2619b6751c0c?source=rss------data_science-5)
+- [Football results: Auditing Jarvis on 25 December](https://medium.com/@nhipbong/football-results-auditing-jarvis-on-25-december-ca9ccddcc242?source=rss------data_science-5)
+- [Regular Expressions &lpar;Regex&rpar; in Python](https://medium.com/@himanibarhate18/regular-expressions-regex-in-python-059ef7511006?source=rss------data_science-5)
+- [5 Python Libraries That Make Your Code Do Many Things at Once in 2026 &lpar;With Timings You Can…](https://python.plainenglish.io/5-python-libraries-that-make-your-code-do-many-things-at-once-in-2026-with-timings-you-can-574b3441c979?source=rss------data_science-5)
+- [Hopeful Stakes 2026: Our AI’s Picks, and Why It Expects a Messy Race](https://medium.com/@northern1.kita1/hopeful-stakes-2026-our-ais-picks-and-why-it-expects-a-messy-race-683af5bab489?source=rss------data_science-5)
+- [Minimum Agreement Theory: A Formal Foundation for Closed Distributed Coordination and Pre-Agreement…](https://medium.com/@tomkob99_89317/minimum-agreement-theory-a-formal-foundation-for-closed-distributed-coordination-and-pre-agreement-fc9e6048f875?source=rss------data_science-5)
+- [Top 30 Enterprise Agentic AI Security, Governance and Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-enterprise-agentic-ai-security-governance-and-architecture-interview-questions-and-answers-1e2b588a0536?source=rss------data_science-5)
+- [The Hidden Life of Traffic Congestion: A Closer Look at New York City’s Roads](https://medium.com/@sudhendu.rai/the-hidden-life-of-traffic-congestion-a-closer-look-at-new-york-citys-roads-585901ed6516?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
