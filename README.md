@@ -105,16 +105,15 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Data Science Debt Is Real, and Nobody Budgets for It](https://medium.com/@dsnehash/data-science-debt-is-real-and-nobody-budgets-for-it-236f279a82c8?source=rss------data_science-5)
-- [Using the Night Sky to Fact-Check an AI Reading Ancient Babylonian Records](https://medium.com/@maurizio_93634/using-the-night-sky-to-fact-check-an-ai-reading-ancient-babylonian-records-21996350b10b?source=rss------data_science-5)
-- [The Unitary Revolution: How Quantum Mathematics Buried Linear Dogmas, Dark Matter, and Copenhagen…](https://dmitryryzhikh.medium.com/the-unitary-revolution-how-quantum-mathematics-buried-linear-dogmas-dark-matter-and-copenhagen-2619b6751c0c?source=rss------data_science-5)
-- [Football results: Auditing Jarvis on 25 December](https://medium.com/@nhipbong/football-results-auditing-jarvis-on-25-december-ca9ccddcc242?source=rss------data_science-5)
-- [Regular Expressions &lpar;Regex&rpar; in Python](https://medium.com/@himanibarhate18/regular-expressions-regex-in-python-059ef7511006?source=rss------data_science-5)
-- [5 Python Libraries That Make Your Code Do Many Things at Once in 2026 &lpar;With Timings You Can…](https://python.plainenglish.io/5-python-libraries-that-make-your-code-do-many-things-at-once-in-2026-with-timings-you-can-574b3441c979?source=rss------data_science-5)
-- [Hopeful Stakes 2026: Our AI’s Picks, and Why It Expects a Messy Race](https://medium.com/@northern1.kita1/hopeful-stakes-2026-our-ais-picks-and-why-it-expects-a-messy-race-683af5bab489?source=rss------data_science-5)
-- [Minimum Agreement Theory: A Formal Foundation for Closed Distributed Coordination and Pre-Agreement…](https://medium.com/@tomkob99_89317/minimum-agreement-theory-a-formal-foundation-for-closed-distributed-coordination-and-pre-agreement-fc9e6048f875?source=rss------data_science-5)
-- [Top 30 Enterprise Agentic AI Security, Governance and Architecture Interview Questions and Answers…](https://skphd.medium.com/top-30-enterprise-agentic-ai-security-governance-and-architecture-interview-questions-and-answers-1e2b588a0536?source=rss------data_science-5)
-- [The Hidden Life of Traffic Congestion: A Closer Look at New York City’s Roads](https://medium.com/@sudhendu.rai/the-hidden-life-of-traffic-congestion-a-closer-look-at-new-york-citys-roads-585901ed6516?source=rss------data_science-5)
+- [A Risk Score Is Not an AI Approval](https://pratiklahudkar.medium.com/a-risk-score-is-not-an-ai-approval-0bdd04c49c78?source=rss------data_science-5)
+- [₹3.70 Lakh for One Night in Jaipur: The Pink City’s New Year Price Tag, in Numbers](https://gunjandadhich.medium.com/3-70-lakh-for-one-night-in-jaipur-the-pink-citys-new-year-price-tag-in-numbers-fecb42003832?source=rss------data_science-5)
+- [In 2026, Ten Random S&amp;P 500 Stocks Beat the Index About 65% of the Time.](https://medium.com/@signum_hq/in-2026-ten-random-s-p-500-stocks-beat-the-index-about-65-of-the-time-2f5fb81065cd?source=rss------data_science-5)
+- [Matplotlib: Visualizing Data With Python — Complete Beginner’s Guide](https://medium.com/@nalinrajput/matplotlib-visualizing-data-with-python-complete-beginners-guide-7fd1bce55bf5?source=rss------data_science-5)
+- [I Tried 728 Settings on 77 Trading Signals. Random Entries Did About the Same.](https://medium.com/@kiss5386/i-tried-728-settings-on-77-trading-signals-random-entries-did-about-the-same-971296a5f732?source=rss------data_science-5)
+- [Data Pruning and Scaling Laws: Is Every Training Example Worth Keeping?](https://medium.com/@izzetcansorna/data-pruning-and-scaling-laws-is-every-training-example-worth-keeping-7f0270c108e9?source=rss------data_science-5)
+- [Percentile Calculation in 7 Tools: The p99 of the Same 100 Rows Came Back 29% Apart](https://medium.com/@nazmul_hasan/percentile-calculation-in-7-tools-the-p99-of-the-same-100-rows-came-back-29-apart-ef062dc16202?source=rss------data_science-5)
+- [Know Your Neighbors, Know Your Class:KNN](https://medium.com/@its.shoryabisht/know-your-neighbors-know-your-class-knn-2ffaa41d3d66?source=rss------data_science-5)
+- [When Sensors Lie: Why Detecting Structural Damage Is Harder Than It Looks](https://medium.com/zerone-magazine/when-sensors-lie-why-detecting-structural-damage-is-harder-than-it-looks-38c00b0fae92?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
