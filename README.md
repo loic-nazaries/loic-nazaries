@@ -105,15 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [A Risk Score Is Not an AI Approval](https://pratiklahudkar.medium.com/a-risk-score-is-not-an-ai-approval-0bdd04c49c78?source=rss------data_science-5)
-- [₹3.70 Lakh for One Night in Jaipur: The Pink City’s New Year Price Tag, in Numbers](https://gunjandadhich.medium.com/3-70-lakh-for-one-night-in-jaipur-the-pink-citys-new-year-price-tag-in-numbers-fecb42003832?source=rss------data_science-5)
-- [In 2026, Ten Random S&amp;P 500 Stocks Beat the Index About 65% of the Time.](https://medium.com/@signum_hq/in-2026-ten-random-s-p-500-stocks-beat-the-index-about-65-of-the-time-2f5fb81065cd?source=rss------data_science-5)
-- [Matplotlib: Visualizing Data With Python — Complete Beginner’s Guide](https://medium.com/@nalinrajput/matplotlib-visualizing-data-with-python-complete-beginners-guide-7fd1bce55bf5?source=rss------data_science-5)
-- [I Tried 728 Settings on 77 Trading Signals. Random Entries Did About the Same.](https://medium.com/@kiss5386/i-tried-728-settings-on-77-trading-signals-random-entries-did-about-the-same-971296a5f732?source=rss------data_science-5)
-- [Data Pruning and Scaling Laws: Is Every Training Example Worth Keeping?](https://medium.com/@izzetcansorna/data-pruning-and-scaling-laws-is-every-training-example-worth-keeping-7f0270c108e9?source=rss------data_science-5)
-- [Percentile Calculation in 7 Tools: The p99 of the Same 100 Rows Came Back 29% Apart](https://medium.com/@nazmul_hasan/percentile-calculation-in-7-tools-the-p99-of-the-same-100-rows-came-back-29-apart-ef062dc16202?source=rss------data_science-5)
-- [Know Your Neighbors, Know Your Class:KNN](https://medium.com/@its.shoryabisht/know-your-neighbors-know-your-class-knn-2ffaa41d3d66?source=rss------data_science-5)
-- [When Sensors Lie: Why Detecting Structural Damage Is Harder Than It Looks](https://medium.com/zerone-magazine/when-sensors-lie-why-detecting-structural-damage-is-harder-than-it-looks-38c00b0fae92?source=rss------data_science-5)
+- [SQL JOINs Explained Simply: How I Connect Two Tables with Examples](https://medium.com/@snekag73/sql-joins-explained-simply-how-i-connect-two-tables-with-examples-37bb523c0c70?source=rss------data_science-5)
+- [Power BI Course in Bangalore — New Year Special Offer 2027](https://medium.com/@gokulemexo/power-bi-course-in-bangalore-new-year-special-offer-2027-0fc0419f1c1b?source=rss------data_science-5)
+- [How long do you need to hold stocks? 98 years of S&amp;P 500 data](https://medium.com/@deeptimemarkets/how-long-do-you-need-to-hold-stocks-98-years-of-s-p-500-data-c8e3afb71569?source=rss------data_science-5)
+- [Data-Driven Decision Making for Modern Businesses](https://medium.com/@trackpi/data-driven-decision-making-for-modern-businesses-f5c08874230f?source=rss------data_science-5)
+- [Rubin Observatory Is Expanding Our View of the Universe — Revealing What Earlier Surveys Could Not…](https://dmitryryzhikh.medium.com/rubin-observatory-is-expanding-our-view-of-the-universe-revealing-what-earlier-surveys-could-not-60f0580c3454?source=rss------data_science-5)
+- [When 85% Accuracy Is Worse Than 63%: A Machine Learning Paradox](https://medium.com/@mekalaajayk/when-85-accuracy-is-worse-than-63-a-machine-learning-paradox-767988568816?source=rss------data_science-5)
+- [The Future of Player Development: Integrating Coaching, Analytics, Technology and Decision Science](https://medium.com/@burgossantiagovictor/the-future-of-player-development-integrating-coaching-analytics-technology-and-decision-science-2d493e2de642?source=rss------data_science-5)
+- [I Discovered Browser Use, and My AI Agent Started Navigating Websites](https://python.plainenglish.io/i-discovered-browser-use-and-my-ai-agent-started-navigating-websites-9ccea3e262f3?source=rss------data_science-5)
+- [I Tried Audiocraft, and Generating AI Music Became a Python Experiment](https://medium.com/top-python-libraries/i-tried-audiocraft-and-generating-ai-music-became-a-python-experiment-0a3d7f7dbcd8?source=rss------data_science-5)
+- [रोबोटिक्स आणि कृत्रिम बुद्धिमत्ता — आधुनिक तंत्रज्ञानाचे भविष्य](https://medium.com/@mutwallituba3/%E0%A4%B0%E0%A5%8B%E0%A4%AC%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%86%E0%A4%A3%E0%A4%BF-%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE-%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%A7%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A5%87-%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF-d21e4ced2ee2?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
