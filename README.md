@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [SQL JOINs Explained Simply: How I Connect Two Tables with Examples](https://medium.com/@snekag73/sql-joins-explained-simply-how-i-connect-two-tables-with-examples-37bb523c0c70?source=rss------data_science-5)
-- [Power BI Course in Bangalore — New Year Special Offer 2027](https://medium.com/@gokulemexo/power-bi-course-in-bangalore-new-year-special-offer-2027-0fc0419f1c1b?source=rss------data_science-5)
-- [How long do you need to hold stocks? 98 years of S&amp;P 500 data](https://medium.com/@deeptimemarkets/how-long-do-you-need-to-hold-stocks-98-years-of-s-p-500-data-c8e3afb71569?source=rss------data_science-5)
-- [Data-Driven Decision Making for Modern Businesses](https://medium.com/@trackpi/data-driven-decision-making-for-modern-businesses-f5c08874230f?source=rss------data_science-5)
-- [Rubin Observatory Is Expanding Our View of the Universe — Revealing What Earlier Surveys Could Not…](https://dmitryryzhikh.medium.com/rubin-observatory-is-expanding-our-view-of-the-universe-revealing-what-earlier-surveys-could-not-60f0580c3454?source=rss------data_science-5)
-- [When 85% Accuracy Is Worse Than 63%: A Machine Learning Paradox](https://medium.com/@mekalaajayk/when-85-accuracy-is-worse-than-63-a-machine-learning-paradox-767988568816?source=rss------data_science-5)
-- [The Future of Player Development: Integrating Coaching, Analytics, Technology and Decision Science](https://medium.com/@burgossantiagovictor/the-future-of-player-development-integrating-coaching-analytics-technology-and-decision-science-2d493e2de642?source=rss------data_science-5)
-- [I Discovered Browser Use, and My AI Agent Started Navigating Websites](https://python.plainenglish.io/i-discovered-browser-use-and-my-ai-agent-started-navigating-websites-9ccea3e262f3?source=rss------data_science-5)
-- [I Tried Audiocraft, and Generating AI Music Became a Python Experiment](https://medium.com/top-python-libraries/i-tried-audiocraft-and-generating-ai-music-became-a-python-experiment-0a3d7f7dbcd8?source=rss------data_science-5)
-- [रोबोटिक्स आणि कृत्रिम बुद्धिमत्ता — आधुनिक तंत्रज्ञानाचे भविष्य](https://medium.com/@mutwallituba3/%E0%A4%B0%E0%A5%8B%E0%A4%AC%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%86%E0%A4%A3%E0%A4%BF-%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE-%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%A7%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A5%87-%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF-d21e4ced2ee2?source=rss------data_science-5)
+- [The Same Layers, Twice: Why New LLMs Are Looping](https://medium.com/models-to-systems/the-same-layers-twice-why-new-llms-are-looping-696b662fabbf?source=rss------data_science-5)
+- [8 Million Judgments Later, Your AI Judge Is Still Flipping Coins](https://medium.com/aiguys/8-million-judgments-later-your-ai-judge-is-still-flipping-coins-5559154f6f0a?source=rss------data_science-5)
+- [My Racing AI Audit Had a Leak. Here Are the Clean Numbers.](https://medium.com/@northern1.kita1/my-racing-ai-audit-had-a-leak-here-are-the-clean-numbers-c9673eafab32?source=rss------data_science-5)
+- [I Discovered EasyOCR, and My Python Scripts Started Reading Images](https://medium.com/top-python-libraries/i-discovered-easyocr-and-my-python-scripts-started-reading-images-b0a3e3362853?source=rss------data_science-5)
+- [Google Adds Gemini Encryption Safeguards as Winbond and Axis Bank Report Cyber Incidents](https://medium.datadriveninvestor.com/google-adds-gemini-encryption-safeguards-as-winbond-and-axis-bank-report-cyber-incidents-1c3423b080c5?source=rss------data_science-5)
+- [I Built My First AI Agent With smolagents — It Was Simpler Than I Expected](https://medium.com/top-python-libraries/i-built-my-first-ai-agent-with-smolagents-it-was-simpler-than-i-expected-00f8485bc240?source=rss------data_science-5)
+- [USPS Shipping Prices Rise Jan. 17, 2027 | Breaking USA News](https://medium.com/@sumbalabbas45/usps-shipping-prices-rise-jan-17-2027-breaking-usa-news-078fbd47ac39?source=rss------data_science-5)
+- [I Tried ColBERT, and My Search Engine Started Understanding More Than Keywords](https://python.plainenglish.io/i-tried-colbert-and-my-search-engine-started-understanding-more-than-keywords-273b5548cd47?source=rss------data_science-5)
+- [SQL CASE WHEN Explained Simply: How I Create New Categories in a Query](https://medium.com/@snekag73/sql-case-when-explained-simply-how-i-create-new-categories-in-a-query-241f4e443aab?source=rss------data_science-5)
+- [How to scrape a public Telegram channel without the API &lpar;Python, no login&rpar;](https://medium.com/@samaanmohammed/how-to-scrape-a-public-telegram-channel-without-the-api-python-no-login-92421dce7419?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
