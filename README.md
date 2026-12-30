@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [The Same Layers, Twice: Why New LLMs Are Looping](https://medium.com/models-to-systems/the-same-layers-twice-why-new-llms-are-looping-696b662fabbf?source=rss------data_science-5)
-- [8 Million Judgments Later, Your AI Judge Is Still Flipping Coins](https://medium.com/aiguys/8-million-judgments-later-your-ai-judge-is-still-flipping-coins-5559154f6f0a?source=rss------data_science-5)
-- [My Racing AI Audit Had a Leak. Here Are the Clean Numbers.](https://medium.com/@northern1.kita1/my-racing-ai-audit-had-a-leak-here-are-the-clean-numbers-c9673eafab32?source=rss------data_science-5)
-- [I Discovered EasyOCR, and My Python Scripts Started Reading Images](https://medium.com/top-python-libraries/i-discovered-easyocr-and-my-python-scripts-started-reading-images-b0a3e3362853?source=rss------data_science-5)
-- [Google Adds Gemini Encryption Safeguards as Winbond and Axis Bank Report Cyber Incidents](https://medium.datadriveninvestor.com/google-adds-gemini-encryption-safeguards-as-winbond-and-axis-bank-report-cyber-incidents-1c3423b080c5?source=rss------data_science-5)
-- [I Built My First AI Agent With smolagents — It Was Simpler Than I Expected](https://medium.com/top-python-libraries/i-built-my-first-ai-agent-with-smolagents-it-was-simpler-than-i-expected-00f8485bc240?source=rss------data_science-5)
-- [USPS Shipping Prices Rise Jan. 17, 2027 | Breaking USA News](https://medium.com/@sumbalabbas45/usps-shipping-prices-rise-jan-17-2027-breaking-usa-news-078fbd47ac39?source=rss------data_science-5)
-- [I Tried ColBERT, and My Search Engine Started Understanding More Than Keywords](https://python.plainenglish.io/i-tried-colbert-and-my-search-engine-started-understanding-more-than-keywords-273b5548cd47?source=rss------data_science-5)
-- [SQL CASE WHEN Explained Simply: How I Create New Categories in a Query](https://medium.com/@snekag73/sql-case-when-explained-simply-how-i-create-new-categories-in-a-query-241f4e443aab?source=rss------data_science-5)
-- [How to scrape a public Telegram channel without the API &lpar;Python, no login&rpar;](https://medium.com/@samaanmohammed/how-to-scrape-a-public-telegram-channel-without-the-api-python-no-login-92421dce7419?source=rss------data_science-5)
+- [The Entropy Loss of Synthetic Data: Understanding the Mathematics of Model Drift.](https://medium.com/@Unbound-Intelligence/the-entropy-loss-of-synthetic-data-understanding-the-mathematics-of-model-drift-6ba1418bb26a?source=rss------data_science-5)
+- [A $10 Million Microwave Weapon Just Fried 49 Drones in One Pulse. The Physics of Why It’s the Only A](https://medium.com/@The-World-Strategist/a-10-million-microwave-weapon-just-fried-49-drones-in-one-pulse-the-physics-of-why-its-the-only-a-c41d9e74ee24?source=rss------data_science-5)
+- [A Mercury Jammer Opened Ukrainian Shells in the Air Above a Russian Trench, The Men Below Were…](https://medium.com/@TheGeopoliticalWorldview/a-mercury-jammer-opened-ukrainian-shells-in-the-air-above-a-russian-trench-the-men-below-were-56beb7b392ac?source=rss------data_science-5)
+- [A $100,000 Verba Missile Burned a $40 Million Ukrainian Jet, The Pilot Fooled One Colour and the…](https://medium.com/@TheGeopoliticalWorldview/a-100-000-verba-missile-burned-a-40-million-ukrainian-jet-the-pilot-fooled-one-colour-and-the-a4092105ff48?source=rss------data_science-5)
+- [A Sosna Missile Burned a Ukrainian Helicopter Through Its Flares, The Pilot Blinded a Seeker That…](https://medium.com/@TheGeopoliticalWorldview/a-sosna-missile-burned-a-ukrainian-helicopter-through-its-flares-the-pilot-blinded-a-seeker-that-b16de2a00af5?source=rss------data_science-5)
+- [When AI Boosts Judgment: Rethinking Roles and Leadership in the Era of Enhanced Decision Support](https://medium.com/@curiousmind1786/when-ai-boosts-judgment-rethinking-roles-and-leadership-in-the-era-of-enhanced-decision-support-7996da7f486e?source=rss------data_science-5)
+- [System Design From Zero to Hero: Part 1 — What Is System Design? A Complete Beginner’s Guide](https://medium.com/@yaduvanshineelam09/system-design-from-zero-to-hero-part-1-what-is-system-design-a-complete-beginners-guide-1ed0a0e56416?source=rss------data_science-5)
+- [Does Poor Testing Accuracy Always Mean High Variance? Revisiting Underfitting in Machine Learning](https://medium.com/@shyamalchoudhuryofficial/does-poor-testing-accuracy-always-mean-high-variance-revisiting-underfitting-in-machine-learning-b6f920626bc8?source=rss------data_science-5)
+- [We Ranked Japan’s Cities Eight Ways. The Hard Part Was Deciding Who to Leave Out](https://medium.com/@heatai/we-ranked-japans-cities-eight-ways-the-hard-part-was-deciding-who-to-leave-out-9d88996abe44?source=rss------data_science-5)
+- [Beyond Data Integration: How Technology Helps Retailers Keep Every System Connected](https://medium.com/@surendr.a10/beyond-data-integration-how-technology-helps-retailers-keep-every-system-connected-7c4c9c18bb9f?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
