@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [The Entropy Loss of Synthetic Data: Understanding the Mathematics of Model Drift.](https://medium.com/@Unbound-Intelligence/the-entropy-loss-of-synthetic-data-understanding-the-mathematics-of-model-drift-6ba1418bb26a?source=rss------data_science-5)
-- [A $10 Million Microwave Weapon Just Fried 49 Drones in One Pulse. The Physics of Why It’s the Only A](https://medium.com/@The-World-Strategist/a-10-million-microwave-weapon-just-fried-49-drones-in-one-pulse-the-physics-of-why-its-the-only-a-c41d9e74ee24?source=rss------data_science-5)
-- [A Mercury Jammer Opened Ukrainian Shells in the Air Above a Russian Trench, The Men Below Were…](https://medium.com/@TheGeopoliticalWorldview/a-mercury-jammer-opened-ukrainian-shells-in-the-air-above-a-russian-trench-the-men-below-were-56beb7b392ac?source=rss------data_science-5)
-- [A $100,000 Verba Missile Burned a $40 Million Ukrainian Jet, The Pilot Fooled One Colour and the…](https://medium.com/@TheGeopoliticalWorldview/a-100-000-verba-missile-burned-a-40-million-ukrainian-jet-the-pilot-fooled-one-colour-and-the-a4092105ff48?source=rss------data_science-5)
-- [A Sosna Missile Burned a Ukrainian Helicopter Through Its Flares, The Pilot Blinded a Seeker That…](https://medium.com/@TheGeopoliticalWorldview/a-sosna-missile-burned-a-ukrainian-helicopter-through-its-flares-the-pilot-blinded-a-seeker-that-b16de2a00af5?source=rss------data_science-5)
-- [When AI Boosts Judgment: Rethinking Roles and Leadership in the Era of Enhanced Decision Support](https://medium.com/@curiousmind1786/when-ai-boosts-judgment-rethinking-roles-and-leadership-in-the-era-of-enhanced-decision-support-7996da7f486e?source=rss------data_science-5)
-- [System Design From Zero to Hero: Part 1 — What Is System Design? A Complete Beginner’s Guide](https://medium.com/@yaduvanshineelam09/system-design-from-zero-to-hero-part-1-what-is-system-design-a-complete-beginners-guide-1ed0a0e56416?source=rss------data_science-5)
-- [Does Poor Testing Accuracy Always Mean High Variance? Revisiting Underfitting in Machine Learning](https://medium.com/@shyamalchoudhuryofficial/does-poor-testing-accuracy-always-mean-high-variance-revisiting-underfitting-in-machine-learning-b6f920626bc8?source=rss------data_science-5)
-- [We Ranked Japan’s Cities Eight Ways. The Hard Part Was Deciding Who to Leave Out](https://medium.com/@heatai/we-ranked-japans-cities-eight-ways-the-hard-part-was-deciding-who-to-leave-out-9d88996abe44?source=rss------data_science-5)
-- [Beyond Data Integration: How Technology Helps Retailers Keep Every System Connected](https://medium.com/@surendr.a10/beyond-data-integration-how-technology-helps-retailers-keep-every-system-connected-7c4c9c18bb9f?source=rss------data_science-5)
+- [The Low-Wage Trap: Why Portugal Cannot Become Rich by Remaining Cheap](https://diogo-ribeiro-1975.medium.com/the-low-wage-trap-why-portugal-cannot-become-rich-by-remaining-cheap-e3507c56d348?source=rss------data_science-5)
+- [Agentic Data Sources in Blue Data Intelligence](https://megagonlabs.medium.com/agentic-data-sources-in-blue-data-intelligence-e0d38f756460?source=rss------data_science-5)
+- [Diffusion Language Models: Can LLM Capabilities Exist Without Autoregression?](https://medium.com/@izzetcansorna/diffusion-language-models-can-llm-capabilities-exist-without-autoregression-bcb77794454a?source=rss------data_science-5)
+- [Why Your AI Chatbots Must Align with How Minds Really React?](https://medium.com/@curiousmind1786/why-your-ai-chatbots-must-align-with-how-minds-really-react-6e5e189daf82?source=rss------data_science-5)
+- [The Bold Anatomy of the Discrete Fourier Transform: A Complete Mechanical Factory of Circular…](https://medium.com/@tomkob99_89317/the-bold-anatomy-of-the-discrete-fourier-transform-a-complete-mechanical-factory-of-circular-34c1a452bc9f?source=rss------data_science-5)
+- [The Data Lab, December 2026: The gigabyte that wouldn’t leave](https://medium.com/@craakash/the-data-lab-december-2026-the-gigabyte-that-wouldnt-leave-c6ac91347a2a?source=rss------data_science-5)
+- [Japan’s Biggest Incinerator Burned About Half of What Its Nameplate Says](https://medium.com/@heatai/japans-biggest-incinerator-burned-about-half-of-what-its-nameplate-says-bf4b3e2f263b?source=rss------data_science-5)
+- [Week 3: Diving Deeper](https://medium.com/@fortuneenwereji/week-3-diving-deeper-6b7a36f063c4?source=rss------data_science-5)
+- [Eigenvalues and Eigenvectors Explained With Real Machine Learning Examples](https://medium.com/@heymona/eigenvalues-eigenvectors-machine-learning-explained-d06276b820e9?source=rss------data_science-5)
+- [Testing Georgia’s 12th-century epic poem with Python and stylometry](https://levanpantsulaia.medium.com/testing-georgias-12th-century-epic-poem-with-python-and-stylometry-9dd15b45d0fa?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
