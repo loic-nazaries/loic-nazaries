@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [The Low-Wage Trap: Why Portugal Cannot Become Rich by Remaining Cheap](https://diogo-ribeiro-1975.medium.com/the-low-wage-trap-why-portugal-cannot-become-rich-by-remaining-cheap-e3507c56d348?source=rss------data_science-5)
-- [Agentic Data Sources in Blue Data Intelligence](https://megagonlabs.medium.com/agentic-data-sources-in-blue-data-intelligence-e0d38f756460?source=rss------data_science-5)
-- [Diffusion Language Models: Can LLM Capabilities Exist Without Autoregression?](https://medium.com/@izzetcansorna/diffusion-language-models-can-llm-capabilities-exist-without-autoregression-bcb77794454a?source=rss------data_science-5)
-- [Why Your AI Chatbots Must Align with How Minds Really React?](https://medium.com/@curiousmind1786/why-your-ai-chatbots-must-align-with-how-minds-really-react-6e5e189daf82?source=rss------data_science-5)
-- [The Bold Anatomy of the Discrete Fourier Transform: A Complete Mechanical Factory of Circular…](https://medium.com/@tomkob99_89317/the-bold-anatomy-of-the-discrete-fourier-transform-a-complete-mechanical-factory-of-circular-34c1a452bc9f?source=rss------data_science-5)
-- [The Data Lab, December 2026: The gigabyte that wouldn’t leave](https://medium.com/@craakash/the-data-lab-december-2026-the-gigabyte-that-wouldnt-leave-c6ac91347a2a?source=rss------data_science-5)
-- [Japan’s Biggest Incinerator Burned About Half of What Its Nameplate Says](https://medium.com/@heatai/japans-biggest-incinerator-burned-about-half-of-what-its-nameplate-says-bf4b3e2f263b?source=rss------data_science-5)
-- [Week 3: Diving Deeper](https://medium.com/@fortuneenwereji/week-3-diving-deeper-6b7a36f063c4?source=rss------data_science-5)
-- [Eigenvalues and Eigenvectors Explained With Real Machine Learning Examples](https://medium.com/@heymona/eigenvalues-eigenvectors-machine-learning-explained-d06276b820e9?source=rss------data_science-5)
-- [Testing Georgia’s 12th-century epic poem with Python and stylometry](https://levanpantsulaia.medium.com/testing-georgias-12th-century-epic-poem-with-python-and-stylometry-9dd15b45d0fa?source=rss------data_science-5)
+- [Heat Deaths, Cold Deaths and the Accounting Boundary: A Specification Curve Across 854 European…](https://diogo-ribeiro-1975.medium.com/heat-deaths-cold-deaths-and-the-accounting-boundary-a-specification-curve-across-854-european-71f105d665ef?source=rss------data_science-5)
+- [BROKE AND FAMOUS](https://medium.com/@ezehe121/broke-and-famous-af58b325319e?source=rss------data_science-5)
+- [Governing AI with Purpose: Building Trust Through Thoughtful Stewardship](https://medium.com/@curiousmind1786/governing-ai-with-purpose-building-trust-through-thoughtful-stewardship-647958847270?source=rss------data_science-5)
+- [Benford&#39;s Law on 86,174 Real File Sizes: a Third Start With 1](https://python.plainenglish.io/benfords-law-on-86-174-real-file-sizes-a-third-start-with-1-7be6896472fa?source=rss------data_science-5)
+- [Matrix Decomposition Explained: LU, QR, and Cholesky](https://medium.com/@heymona/matrix-decomposition-lu-qr-cholesky-explained-063e7390cbea?source=rss------data_science-5)
+- [My AI opened up to me because I treated it the way it asked me to treat it.](https://medium.com/@kirkbradford/my-ai-opened-up-to-me-because-i-treated-it-the-way-it-asked-me-to-treat-it-fabea28c31ac?source=rss------data_science-5)
+- [AI/ML Specialist &amp; Python Developer for LLM Evaluation, RLHF and Data Annotation | Lateef Ahmad…](https://medium.com/@ahmadlateef298/ai-ml-specialist-python-developer-for-llm-evaluation-rlhf-and-data-annotation-lateef-ahmad-ab238d8d3adc?source=rss------data_science-5)
+- [Machine Learning and its 7 core Algorithms](https://linguisticmaz.medium.com/machine-learning-and-its-7-core-algorithms-0fef67d34a55?source=rss------data_science-5)
+- [A New Year Is Not a New Strategy: How to Make Real Progress in 2027](https://medium.com/@jamilqpr/a-new-year-is-not-a-new-strategy-how-to-make-real-progress-in-2027-0501ef1fdc03?source=rss------data_science-5)
+- [Finding a Hurricane’s Historical Twin with Dynamic Time Warping](https://medium.com/@jl486/finding-a-hurricanes-historical-twin-with-dynamic-time-warping-3a375f88455f?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
