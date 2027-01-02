@@ -105,16 +105,16 @@ And of course, you may find me on the 'Usual Suspects', that are &nbsp;
 ### :newspaper: Latest Medium Stories in **Data Science**
 
 <!-- MEDIUM-STORY-LIST:START -->
-- [Heat Deaths, Cold Deaths and the Accounting Boundary: A Specification Curve Across 854 European…](https://diogo-ribeiro-1975.medium.com/heat-deaths-cold-deaths-and-the-accounting-boundary-a-specification-curve-across-854-european-71f105d665ef?source=rss------data_science-5)
-- [BROKE AND FAMOUS](https://medium.com/@ezehe121/broke-and-famous-af58b325319e?source=rss------data_science-5)
-- [Governing AI with Purpose: Building Trust Through Thoughtful Stewardship](https://medium.com/@curiousmind1786/governing-ai-with-purpose-building-trust-through-thoughtful-stewardship-647958847270?source=rss------data_science-5)
-- [Benford&#39;s Law on 86,174 Real File Sizes: a Third Start With 1](https://python.plainenglish.io/benfords-law-on-86-174-real-file-sizes-a-third-start-with-1-7be6896472fa?source=rss------data_science-5)
-- [Matrix Decomposition Explained: LU, QR, and Cholesky](https://medium.com/@heymona/matrix-decomposition-lu-qr-cholesky-explained-063e7390cbea?source=rss------data_science-5)
-- [My AI opened up to me because I treated it the way it asked me to treat it.](https://medium.com/@kirkbradford/my-ai-opened-up-to-me-because-i-treated-it-the-way-it-asked-me-to-treat-it-fabea28c31ac?source=rss------data_science-5)
-- [AI/ML Specialist &amp; Python Developer for LLM Evaluation, RLHF and Data Annotation | Lateef Ahmad…](https://medium.com/@ahmadlateef298/ai-ml-specialist-python-developer-for-llm-evaluation-rlhf-and-data-annotation-lateef-ahmad-ab238d8d3adc?source=rss------data_science-5)
-- [Machine Learning and its 7 core Algorithms](https://linguisticmaz.medium.com/machine-learning-and-its-7-core-algorithms-0fef67d34a55?source=rss------data_science-5)
-- [A New Year Is Not a New Strategy: How to Make Real Progress in 2027](https://medium.com/@jamilqpr/a-new-year-is-not-a-new-strategy-how-to-make-real-progress-in-2027-0501ef1fdc03?source=rss------data_science-5)
-- [Finding a Hurricane’s Historical Twin with Dynamic Time Warping](https://medium.com/@jl486/finding-a-hurricanes-historical-twin-with-dynamic-time-warping-3a375f88455f?source=rss------data_science-5)
+- [Version B Wins on Mobile and on Desktop, and Loses Overall](https://medium.com/@support_2686/version-b-wins-on-mobile-and-on-desktop-and-loses-overall-a0c21d679789?source=rss------data_science-5)
+- [Predicting the 2027 F1 Champion: What Nine Seasons of Data Reveal](https://medium.com/@farhanadiwidya/predicting-the-2027-f1-champion-what-nine-seasons-of-data-reveal-f19fc2b4dab4?source=rss------data_science-5)
+- [I Reverse-Engineered Citadel’s Gamma Hedge Through the Lens of Basel III Endgame.](https://medium.com/@lumerastyle06/i-reverse-engineered-citadels-gamma-hedge-through-the-lens-of-basel-iii-endgame-bbaf7ea7e0ec?source=rss------data_science-5)
+- [5 Beginner Bioinformatics Mistakes I Made So You Don’t Have To](https://medium.com/@nitika.mjn23/5-beginner-bioinformatics-mistakes-i-made-so-you-dont-have-to-ea86e21896c3?source=rss------data_science-5)
+- [7 Python Libraries for Getting Reliable JSON From AI Models](https://blog.stackademic.com/7-python-libraries-for-getting-reliable-json-from-ai-models-668904e428bd?source=rss------data_science-5)
+- [I Ran 10.45 Million Box Range Trades. On Short Charts It Was About Zero Before Fees.](https://medium.com/@kiss5386/i-ran-10-45-million-box-range-trades-on-short-charts-it-was-about-zero-before-fees-a197ee34e351?source=rss------data_science-5)
+- [Why Vibing Apps With AI Is Like Planting Trees](https://medium.com/food-for-ai/why-vibing-apps-with-ai-is-like-planting-trees-6117e7439ec3?source=rss------data_science-5)
+- [How to Navigate AI’s Predictability Puzzle?: A Guide for Those Shaping Emerging Technologies](https://medium.com/@curiousmind1786/how-to-navigate-ais-predictability-puzzle-a-guide-for-those-shaping-emerging-technologies-f0dd6f351093?source=rss------data_science-5)
+- [Dynamical systems in real life: the population of Colombia](https://medium.com/@etechoptimist/dynamical-systems-in-real-life-the-population-of-colombia-f6202f8b91cc?source=rss------data_science-5)
+- [Rice in Japan Got a Third Cheaper in a Year. It Still Costs 50% More Than in 2020.](https://medium.com/@heatai/rice-in-japan-got-a-third-cheaper-in-a-year-it-still-costs-50-more-than-in-2020-bfadcb17a87a?source=rss------data_science-5)
 <!-- MEDIUM-STORY-LIST:END -->
 
 &nbsp;
